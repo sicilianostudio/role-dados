@@ -175,15 +175,24 @@ def main():
     if args.input:
         with open(args.input, encoding="utf-8") as f:
             elements = json.load(f).get("elements", [])
+    previous = load_previous()
+    status = {"started": dt.datetime.now(dt.timezone.utc).isoformat()}
+    if args.input:
+        places = [p for p in (compact(e) for e in elements) if p]
     else:
-        elements = fetch_overpass()
-
-    places = [p for p in (compact(e) for e in elements) if p]
+        try:
+            places = [p for p in (compact(e) for e in fetch_overpass()) if p]
+        except SystemExit as e:
+            # Overpass fora do ar: reaproveita os lugares do OSM da coleta anterior e segue.
+            places = [p for k, p in previous.items() if not k.startswith("cnpj-")]
+            status["osm_error"] = str(e)
+            status["osm_kept_from_previous"] = len(places)
+            log(f"{e} -> usando os {len(places)} lugares do OSM da coleta anterior")
+            if not places:
+                raise
     places.sort(key=lambda p: (p["type"], p["id"]))
     log(f"OSM: {len(places)} lugares com nome")
-
-    previous = load_previous()
-    status = {"started": dt.datetime.now(dt.timezone.utc).isoformat(), "osm": len(places)}
+    status["osm"] = len(places)
 
     # Bares e restaurantes da Receita Federal que o OSM não tem.
     if not args.skip_cnpj:
