@@ -130,7 +130,13 @@ def from_osm(e):
 NOT_BAR = {"juice_bar", "snack_bar", "salad_bar", "sushi_bar", "oyster_bar", "milk_bar", "acai_bar",
            "coffee_bar", "espresso_bar", "candy_bar", "nail_bar", "oxygen_bar", "dessert_bar", "raw_bar",
            "noodle_bar", "poke_bar", "hot_dog_bar", "bar_and_grill", "barber", "barbecue", "barbershop",
-           "bar_supply", "bartending_school", "sandwich_bar", "smoothie_bar", "brow_bar", "blow_dry_bar"}
+           "bar_supply", "bartending_school", "sandwich_bar", "smoothie_bar", "brow_bar", "blow_dry_bar",
+           "smoothie_juice_bar"}
+
+# Categorias que pareciam rolê mas não são.
+NOT_ROLE = {"smoothie_juice_bar", "movie_television_studio", "restaurant_equipment_and_supply",
+            "food_beverage_distributor", "food_delivery_service", "pizza_delivery_service",
+            "music_production", "music_school", "dance_studio", "theatrical_production"}
 
 
 def _labels(r):
@@ -152,8 +158,12 @@ def overture_kind(r):
     def tok(word, where=None):
         return any(word in l.split("_") and l not in NOT_BAR for l in (where or labels))
 
+    if any(l in NOT_ROLE for l in primary):
+        return None
     if has(r"karaoke"):
         return "karaoke"
+    if any(l == "nightlife_venue" for l in primary):
+        return "balada"
     if has(r"night_?club|dance_club|discotheque|disco\b", primary) or has(r"night_?club|dance_club"):
         return "balada"
     if has(r"wine_bar|wine_tasting|winery", primary):
