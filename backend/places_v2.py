@@ -55,6 +55,8 @@ def by_name(kind, name):
     n = norm(name)
     if "karaok" in n:
         return "karaoke"
+    if kind in ("restaurante", "cafe") and re.search(r"\blistening\b|\bspeakeasy\b|\bpub\b|\bgastrobar\b|\bboteco\b|\bbotequim\b", n):
+        return "bar"
     if kind in ("bar", "restaurante") and re.search(r"\b(vinho|vinhos|wine|enoteca|vinoteca)\b", n):
         return "vinho"
     if kind in ("bar", "restaurante") and re.search(r"\b(cervejaria|brewpub|brewing|brew|chopperia|taproom)\b", n):
@@ -212,7 +214,7 @@ def from_overture(r):
     names = r.get("names") or {}
     name = (names.get("primary") if isinstance(names, dict) else None) or ""
     name = name.strip()
-    if len(name) < 2 or r.get("lat") is None:
+    if len(name) < 2 or r.get("lat") is None or norm(name) in ("unnamed venue", "unnamed", "sem nome"):
         return None, "sem_nome"
     if (r.get("operating_status") or "open").lower() not in ("open", "none", ""):
         return None, "fechado"

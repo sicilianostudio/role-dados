@@ -32,6 +32,7 @@ import traceback
 import cnpj_source
 import overture_source
 import places_v2
+import app_export
 
 OVERPASS = [
     "https://overpass-api.de/api/interpreter",
@@ -75,6 +76,7 @@ OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUT_FILE = os.path.join(OUT_DIR, "bares-sp.json")
 STATUS_FILE = os.path.join(OUT_DIR, "status.json")
 OUT_V2 = os.path.join(OUT_DIR, "lugares-sp.json")
+OUT_APP = os.path.join(OUT_DIR, "lugares-sp-app.json")
 USER_AGENT = "RoleSP-collector/1.0 (github actions)"
 
 
@@ -280,9 +282,24 @@ def write_v2(osm_compact, args, status):
     with open(OUT_V2, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     status["v2"] = summary
+    write_app(allp, out["updated"], out["license"], status)
     status["v2_fields"] = dict(sorted(extras.items(), key=lambda kv: -kv[1]))
     status["v2_size_mb"] = round(os.path.getsize(OUT_V2) / 1e6, 2)
     log("v2:", json.dumps(summary, ensure_ascii=False))
+
+
+def write_app(allp, updated, license_text, status):
+    recs = [app_export.record(p) for p in allp]
+    vibes = {}
+    for r in recs:
+        for v in r.get("x", []):
+            vibes[v] = vibes.get(v, 0) + 1
+    out = {"v": 2, "updated": updated, "license": license_text, "count": len(recs),
+           "kinds": places_v2.KINDS, "defaultOn": sorted(places_v2.DEFAULT_ON), "p": recs}
+    with open(OUT_APP, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    status["app_size_mb"] = round(os.path.getsize(OUT_APP) / 1e6, 2)
+    status["app_vibes"] = dict(sorted(vibes.items(), key=lambda kv: -kv[1]))
 
 
 def main():
