@@ -1,0 +1,34 @@
+name: Coletar bares de SP
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # toda segunda, 03:17 em São Paulo
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Baixar do OpenStreetMap e achar place IDs do Google
+        env:
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+        run: python3 backend/collector.py
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "role-bot"
+          git config user.email "role-bot@users.noreply.github.com"
+          git add data/bares-sp.json
+          git diff --cached --quiet && echo "Sem mudanças" && exit 0
+          git commit -m "Atualiza bares de SP ($(date -u +%Y-%m-%d))"
+          git push
