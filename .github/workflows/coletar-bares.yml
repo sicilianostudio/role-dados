@@ -22,12 +22,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Instalar DuckDB (lê o Overture direto da Amazon)
+        run: pip install duckdb
+
       - name: Espaço em disco para a base do CNPJ
         run: |
           sudo mkdir -p /mnt/cnpj && sudo chown "$USER" /mnt/cnpj
           df -h / /mnt
 
-      - name: Baixar do OpenStreetMap, da Receita (CNPJ) e do IBGE
+      - name: Baixar do OpenStreetMap e do Overture Maps
         env:
           GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
           CNPJ_TMP: /mnt/cnpj
