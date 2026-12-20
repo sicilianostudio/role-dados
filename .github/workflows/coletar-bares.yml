@@ -22,9 +22,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Baixar do OpenStreetMap e achar place IDs do Google
+      - name: Espaço em disco para a base do CNPJ
+        run: |
+          sudo mkdir -p /mnt/cnpj && sudo chown "$USER" /mnt/cnpj
+          df -h / /mnt
+
+      - name: Baixar do OpenStreetMap, da Receita (CNPJ) e do IBGE
         env:
           GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+          CNPJ_TMP: /mnt/cnpj
         run: python3 backend/collector.py
 
       - name: Salvar no repositório
@@ -34,4 +40,5 @@ jobs:
           git add data/
           git diff --cached --quiet && echo "Sem mudanças" && exit 0
           git commit -m "Atualiza bares de SP ($(date -u +%Y-%m-%d))"
+          git pull --rebase -q || true
           git push
