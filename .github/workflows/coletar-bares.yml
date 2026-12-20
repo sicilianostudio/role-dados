@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: coletar
+  cancel-in-progress: false
+
 jobs:
   coletar:
     runs-on: ubuntu-latest
@@ -40,8 +44,11 @@ jobs:
         run: |
           git config user.name "role-bot"
           git config user.email "role-bot@users.noreply.github.com"
+          # Os arquivos de data/ são gerados do zero: em vez de mesclar, parte da versão
+          # mais nova do GitHub e grava os nossos por cima.
+          git fetch -q origin main
+          git reset -q origin/main
           git add data/
           git diff --cached --quiet && echo "Sem mudanças" && exit 0
-          git commit -m "Atualiza bares de SP ($(date -u +%Y-%m-%d))"
-          git pull --rebase -q || true
-          git push
+          git commit -q -m "Atualiza lugares de SP ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:main

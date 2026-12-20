@@ -168,7 +168,8 @@ def overture_kind(r):
         return "teatro_cinema"
     if has(r"museum|art_gallery|cultural_cent|arts_cent|art_cent|exhibition", primary):
         return "cultura"
-    if has(r"bookstore|book_store|book_shop|bookshop|books_|comic_book|^books$", primary):
+    tax_primary = [labels[1]] if len(labels) > 1 else labels[:1]
+    if has(r"bookstore|book_store|book_shop|bookshop|comic_book", tax_primary):
         return "livraria"
     if has(r"ice_cream|gelato|frozen_yogurt|dessert|candy|chocolat|patisser|pastry|cake|confection|donut|acai|creperie", primary):
         return "doce"
