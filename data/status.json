@@ -1,11 +1,15 @@
 {
-  "started": "2026-12-20T03:10:34.279677+00:00",
+  "started": "2026-12-20T04:22:35.476099+00:00",
+  "osm_error": "Não deu para baixar do Overpass: Expecting value: line 1 column 1 (char 0)",
+  "osm_kept_from_previous": 2950,
   "osm": 2950,
-  "cnpj_error": "URLError: <urlopen error timed out>",
-  "cnpj_trace": "the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/role-dados/role-dados/backend/collector.py\", line 191, in main\n    cnpj = cnpj_source.fetch_cnpj_places(status)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/role-dados/role-dados/backend/cnpj_source.py\", line 101, in fetch_cnpj_places\n    month, urls = latest_month_files()\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/role-dados/role-dados/backend/cnpj_source.py\", line 58, in latest_month_files\n    hrefs = _propfind(RECEITA_WEBDAV)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/role-dados/role-dados/backend/cnpj_source.py\", line 51, in _propfind\n    with urllib.request.urlopen(req, timeout=120) as r:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 515, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 532, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n",
+  "cnpj_receita_error": "URLError: <urlopen error timed out>",
+  "opencnpj_zip_mb": 9227,
+  "cnpj_error": "BadZipFile: File is not a zip file",
+  "cnpj_trace": " ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 515, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 532, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/role-dados/role-dados/backend/collector.py\", line 200, in main\n    cnpj = cnpj_source.fetch_cnpj_places(status)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/role-dados/role-dados/backend/cnpj_source.py\", line 131, in fetch_cnpj_places\n    found = fetch_from_opencnpj(status)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/role-dados/role-dados/backend/cnpj_source.py\", line 147, in fetch_from_opencnpj\n    with zipfile.ZipFile(path) as z:\n         ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 1396, in __init__\n    self._RealGetContents()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 1463, in _RealGetContents\n    raise BadZipFile(\"File is not a zip file\")\nzipfile.BadZipFile: File is not a zip file\n",
   "cnpj_kept_from_previous": 0,
   "version": 1,
-  "updated": "2026-12-20T03:12:36+00:00",
+  "updated": "2026-12-20T04:33:04+00:00",
   "license": "© colaboradores do OpenStreetMap (ODbL); CNPJ: Receita Federal; endereços: IBGE CNEFE 2022",
   "count": 2950,
   "withHours": 489,
@@ -20,5 +24,5 @@
   "bySource": {
     "osm": 2950
   },
-  "finished": "2026-12-20T03:12:36.300855+00:00"
+  "finished": "2026-12-20T04:33:04.877719+00:00"
 }
