@@ -27,6 +27,9 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import traceback
+
+import cnpj_source
 
 OVERPASS = [
     "https://overpass-api.de/api/interpreter",
@@ -52,6 +55,7 @@ KEEP_TAGS = {
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUT_FILE = os.path.join(OUT_DIR, "bares-sp.json")
+STATUS_FILE = os.path.join(OUT_DIR, "status.json")
 USER_AGENT = "RoleSP-collector/1.0 (github actions)"
 
 
@@ -165,6 +169,7 @@ def attach_google_ids(places, previous, key, max_lookups):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", help="arquivo JSON do Overpass (para testar sem internet)")
+    ap.add_argument("--skip-cnpj", action="store_true", help="não baixa a base da Receita")
     args = ap.parse_args()
 
     if args.input:
@@ -178,29 +183,53 @@ def main():
     log(f"OSM: {len(places)} lugares com nome")
 
     previous = load_previous()
+    status = {"started": dt.datetime.now(dt.timezone.utc).isoformat(), "osm": len(places)}
+
+    # Bares e restaurantes da Receita Federal que o OSM não tem.
+    if not args.skip_cnpj:
+        try:
+            cnpj = cnpj_source.fetch_cnpj_places(status)
+            cnpj = cnpj_source.geocode(cnpj, status)
+            places += cnpj_source.merge_with_osm(places, cnpj, status)
+        except Exception as e:  # noqa: BLE001
+            status["cnpj_error"] = f"{type(e).__name__}: {e}"
+            status["cnpj_trace"] = traceback.format_exc()[-2000:]
+            log("Receita/IBGE falhou:", e)
+            # Mantém os lugares da Receita da coleta anterior.
+            kept = [p for k, p in previous.items() if k.startswith("cnpj-")]
+            places += kept
+            status["cnpj_kept_from_previous"] = len(kept)
+
     key = os.environ.get("GOOGLE_PLACES_KEY", "").strip()
     attach_google_ids(places, previous, key, int(os.environ.get("GOOGLE_MAX_LOOKUPS", "4000")))
 
     by_amenity = {}
+    by_source = {}
     for p in places:
+        by_source[p["type"] if p["type"] == "cnpj" else "osm"] = by_source.get(p["type"] if p["type"] == "cnpj" else "osm", 0) + 1
         a = p["tags"].get("amenity", "?")
         by_amenity[a] = by_amenity.get(a, 0) + 1
 
     out = {
         "version": 1,
         "updated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
-        "license": "Dados © colaboradores do OpenStreetMap (ODbL)",
+        "license": "© colaboradores do OpenStreetMap (ODbL); CNPJ: Receita Federal; endereços: IBGE CNEFE 2022",
         "count": len(places),
         "withHours": sum(1 for p in places if "opening_hours" in p["tags"]),
         "withGoogleID": sum(1 for p in places if p.get("g")),
         "byAmenity": by_amenity,
+        "bySource": by_source,
         "elements": places,
     }
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     summary = {k: v for k, v in out.items() if k != "elements"}
-    log(json.dumps(summary, ensure_ascii=False, indent=2))
+    status.update(summary)
+    status["finished"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    with open(STATUS_FILE, "w", encoding="utf-8") as f:
+        json.dump(status, f, ensure_ascii=False, indent=2)
+    log(json.dumps(status, ensure_ascii=False, indent=2)[:4000])
 
 
 if __name__ == "__main__":
