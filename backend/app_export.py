@@ -247,6 +247,8 @@ def record(p):
         for k, src in (("mu", "musica"), ("tp", "dica"), ("ig", "instagram"), ("h", "horario"), ("hs", "horario_fonte")):
             if pick.get(src):
                 r[k] = pick[src]
+        if pick.get("emoji"):
+            r["e"] = pick["emoji"]       # emoji escolhido à mão, pelo nome do lugar
         if pick.get("ficha"):
             # ficha completa: pedir (lista), quando, fila, ambiente, desde
             r["fx"] = {k: v for k, v in pick["ficha"].items() if v}

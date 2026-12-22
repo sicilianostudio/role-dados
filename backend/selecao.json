@@ -18,7 +18,8 @@
   ],
   "musica": "Jazz e soul baixinho",
   "dica": "Chegue cedo ou reserve: a fila da escada cresce depois das 21h.",
-  "instagram": "https://www.instagram.com/subastor/"
+  "instagram": "https://www.instagram.com/subastor/",
+  "emoji": "🍸"
  },
  {
   "id": "n12356948989",
@@ -39,7 +40,8 @@
   ],
   "musica": "Pop e indie",
   "dica": "Vá em dia de semana para conseguir lugar no balcão.",
-  "instagram": "https://www.instagram.com/guilhotinabar/"
+  "instagram": "https://www.instagram.com/guilhotinabar/",
+  "emoji": "🔪"
  },
  {
   "id": "n6481658285",
@@ -59,7 +61,8 @@
    "hype"
   ],
   "musica": "DJ e jazz",
-  "dica": "Combine com um espetáculo no Municipal ou um jantar no Centro."
+  "dica": "Combine com um espetáculo no Municipal ou um jantar no Centro.",
+  "emoji": "🏛️"
  },
  {
   "id": "n4528895691",
@@ -79,7 +82,8 @@
    "hype"
   ],
   "musica": "Hip hop e soul",
-  "dica": "Peça os drinks da casa e algo para beliscar no balcão."
+  "dica": "Peça os drinks da casa e algo para beliscar no balcão.",
+  "emoji": "🍜"
  },
  {
   "id": "v98e95885-0666-49a6-b56e-ec4640ed9bbc",
@@ -98,7 +102,8 @@
    "date"
   ],
   "musica": "Rock clássico baixo",
-  "dica": "Peça uma degustação guiada se quiser conhecer estilos diferentes."
+  "dica": "Peça uma degustação guiada se quiser conhecer estilos diferentes.",
+  "emoji": "🥃"
  },
  {
   "id": "vfc133b2b-20db-4d98-b170-71cd470ebab7",
@@ -118,7 +123,8 @@
   ],
   "musica": "Rock e indie",
   "dica": "A calçada vira extensão do bar nas noites cheias.",
-  "instagram": "https://www.instagram.com/guaritabar/"
+  "instagram": "https://www.instagram.com/guaritabar/",
+  "emoji": "💂"
  },
  {
   "id": "n13450313101",
@@ -139,7 +145,8 @@
   ],
   "musica": "Jazz",
   "dica": "São poucos bancos: vá cedo e sem grupo grande.",
-  "instagram": "https://www.instagram.com/fel.sp/"
+  "instagram": "https://www.instagram.com/fel.sp/",
+  "emoji": "🍸"
  },
  {
   "id": "v03b973bf-481c-4e79-9f64-3f4445607048",
@@ -158,7 +165,8 @@
   ],
   "musica": "Variado",
   "dica": "Bom para esticar depois de um jantar no Centro.",
-  "instagram": "https://www.instagram.com/infini.bar/"
+  "instagram": "https://www.instagram.com/infini.bar/",
+  "emoji": "♾️"
  },
  {
   "id": "n11403815602",
@@ -176,7 +184,8 @@
    "grupo"
   ],
   "musica": "Variado",
-  "dica": "Bom para começar a noite antes de seguir por Pinheiros."
+  "dica": "Bom para começar a noite antes de seguir por Pinheiros.",
+  "emoji": "🐱"
  },
  {
   "id": "v4785338c-afee-423a-a4e4-446c27891b83",
@@ -199,7 +208,8 @@
   "dica": "Divida uma pizza no balcão antes dos drinks.",
   "instagram": "https://www.instagram.com/o.picco/",
   "horario": "Tu-Su 18:00-24:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🍕"
  },
  {
   "id": "n7004330307",
@@ -219,7 +229,8 @@
    "drinks"
   ],
   "musica": "Jazz e bossa",
-  "dica": "O picadinho é o pedido da casa."
+  "dica": "O picadinho é o pedido da casa.",
+  "emoji": "🎩"
  },
  {
   "id": "n1738042648",
@@ -240,7 +251,8 @@
   ],
   "musica": "Sem música alta",
   "dica": "Chope e bolinho de bacalhau no fim de tarde.",
-  "instagram": "https://www.instagram.com/baroriginal/"
+  "instagram": "https://www.instagram.com/baroriginal/",
+  "emoji": "🍺"
  },
  {
   "id": "w1180734344",
@@ -260,7 +272,8 @@
    "tarde"
   ],
   "musica": "Samba e MPB",
-  "dica": "Vá no sábado à tarde e peça o bolinho de abóbora com carne seca."
+  "dica": "Vá no sábado à tarde e peça o bolinho de abóbora com carne seca.",
+  "emoji": "🍤"
  },
  {
   "id": "n2098302406",
@@ -280,7 +293,8 @@
    "grupo"
   ],
   "musica": "Samba e MPB ao vivo",
-  "dica": "Confira a programação: os shows costumam ter couvert."
+  "dica": "Confira a programação: os shows costumam ter couvert.",
+  "emoji": "🪘"
  },
  {
   "id": "n13854678393",
@@ -316,7 +330,8 @@
    "fila": "Costuma ter espera. São cerca de 14 mesas e a galera aguarda bebendo na calçada.",
    "ambiente": "Boteco de esquina, salão pequeno e pracinha de paralelepípedo na frente.",
    "desde": "2005"
-  }
+  },
+  "emoji": "🍗"
  },
  {
   "id": "n2869109090",
@@ -337,7 +352,8 @@
   ],
   "musica": "Sem música alta",
   "dica": "Ótimo para ver jogo ou levar quem ama futebol.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "⚽"
  },
  {
   "id": "n2622533015",
@@ -357,7 +373,8 @@
    "grupo"
   ],
   "musica": "Sem música",
-  "dica": "Um dos poucos lugares bons para comer de madrugada na Vila."
+  "dica": "Um dos poucos lugares bons para comer de madrugada na Vila.",
+  "emoji": "🍻"
  },
  {
   "id": "n13062344208",
@@ -377,7 +394,8 @@
    "agitado"
   ],
   "musica": "Sem música",
-  "dica": "Peça empanada de carne e cerveja de garrafa."
+  "dica": "Peça empanada de carne e cerveja de garrafa.",
+  "emoji": "🥟"
  },
  {
   "id": "va1e77a6c-950a-47b8-947a-06dc1de9ba5e",
@@ -397,7 +415,8 @@
    "grupo"
   ],
   "musica": "Sem música",
-  "dica": "Tem prato feito bom e barato no almoço."
+  "dica": "Tem prato feito bom e barato no almoço.",
+  "emoji": "🛒"
  },
  {
   "id": "v635e13b2-a53f-4d8f-a431-fb80fa77c90f",
@@ -417,7 +436,8 @@
    "grupo"
   ],
   "musica": "Sem música",
-  "dica": "O bolinho de carne é obrigatório."
+  "dica": "O bolinho de carne é obrigatório.",
+  "emoji": "🥘"
  },
  {
   "id": "v03e99340-823c-41f9-8d98-7d5e35df1a64",
@@ -436,7 +456,8 @@
    "comer_bem"
   ],
   "musica": "Soul e brasilidades",
-  "dica": "Sente no balcão e peça o bolovo."
+  "dica": "Sente no balcão e peça o bolovo.",
+  "emoji": "👄"
  },
  {
   "id": "v2de88ac1-be55-4f5c-a6df-1770932d8680",
@@ -456,7 +477,8 @@
    "madrugada"
   ],
   "musica": "DJ, pop e brasilidades",
-  "dica": "Enche tarde: o auge é depois da meia-noite."
+  "dica": "Enche tarde: o auge é depois da meia-noite.",
+  "emoji": "🐈"
  },
  {
   "id": "n4528920989",
@@ -476,7 +498,8 @@
    "turistao"
   ],
   "musica": "Sem música alta",
-  "dica": "Reserve e emende com um passeio pelo Copan."
+  "dica": "Reserve e emende com um passeio pelo Copan.",
+  "emoji": "🐆"
  },
  {
   "id": "v73ffe588-2db0-4f79-9b00-a5ba15b6790f",
@@ -496,7 +519,8 @@
    "madrugada"
   ],
   "musica": "Jazz e DJ",
-  "dica": "Peça um lugar no mezanino, de frente para o janelão."
+  "dica": "Peça um lugar no mezanino, de frente para o janelão.",
+  "emoji": "🌊"
  },
  {
   "id": "v88cc9e13-dd85-4dde-bb8b-7d4e58e8d963",
@@ -515,7 +539,8 @@
    "tranquilo"
   ],
   "musica": "Jazz baixo",
-  "dica": "Perfeito para ir a dois e conversar."
+  "dica": "Perfeito para ir a dois e conversar.",
+  "emoji": "🪑"
  },
  {
   "id": "v4769e80c-76cc-45e9-abe5-cfb60fcdb20d",
@@ -535,7 +560,8 @@
    "agitado"
   ],
   "musica": "Samba e choro ao vivo",
-  "dica": "Chegue antes do show começar: depois, só em pé e apertado."
+  "dica": "Chegue antes do show começar: depois, só em pé e apertado.",
+  "emoji": "🪘"
  },
  {
   "id": "v03a45572-e075-4fe0-aa5c-e07d52ba0f1b",
@@ -554,7 +580,8 @@
    "cerveja"
   ],
   "musica": "Pop e sertanejo",
-  "dica": "Fica cheio de quinta a sábado."
+  "dica": "Fica cheio de quinta a sábado.",
+  "emoji": "🐄"
  },
  {
   "id": "v6ad317d7-c2a1-449f-907d-b67eb8424a5a",
@@ -575,7 +602,8 @@
   ],
   "musica": "Jazz",
   "dica": "Reserve com antecedência.",
-  "instagram": "https://www.instagram.com/subastor/"
+  "instagram": "https://www.instagram.com/subastor/",
+  "emoji": "🔐"
  },
  {
   "id": "n4918369714",
@@ -599,7 +627,8 @@
   "instagram": "https://www.instagram.com/estherrooftop/",
   "horario": "Mo-Th 12:00-15:00,18:00-23:00; Fr 12:00-15:00,18:00-24:00; Sa 12:00-24:00; Su 12:00-17:00",
   "horario_fonte": "site oficial, 21/12/2026",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🌇"
  },
  {
   "id": "n5278298946",
@@ -620,7 +649,8 @@
   ],
   "musica": "Piano ao vivo",
   "dica": "O piano-bar permite curtir a vista sem jantar completo.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🇮🇹"
  },
  {
   "id": "n12469626101",
@@ -640,7 +670,8 @@
    "turistao"
   ],
   "musica": "DJ lounge",
-  "dica": "O pôr do sol é o melhor horário."
+  "dica": "O pôr do sol é o melhor horário.",
+  "emoji": "🌃"
  },
  {
   "id": "va299260c-1bd1-482c-9276-b1d35db5f50e",
@@ -663,7 +694,8 @@
   "dica": "Reserve uma mesa perto da janela.",
   "instagram": "https://www.instagram.com/SeenSaopaulo/",
   "horario": "Mo-Sa 19:00-01:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "👀"
  },
  {
   "id": "n5249431521",
@@ -684,7 +716,8 @@
   ],
   "musica": "Pop, funk e eletrônico",
   "dica": "Lota no fim de tarde de sábado.",
-  "instagram": "https://www.instagram.com/highlinebar/"
+  "instagram": "https://www.instagram.com/highlinebar/",
+  "emoji": "🏙️"
  },
  {
   "id": "v940cef77-33b7-4bcd-a6d8-624bcc9a6ad5",
@@ -706,7 +739,8 @@
   "dica": "Compre ingresso antes e chegue cedo para jantar.",
   "instagram": "https://www.instagram.com/bluenotesp/",
   "horario": "Tu-Fr 12:00-01:30; Sa 19:00-02:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🎺"
  },
  {
   "id": "n9969076355",
@@ -727,7 +761,8 @@
   ],
   "musica": "Blues, jazz e soul ao vivo",
   "dica": "Veja a agenda: tem noites de tributo bem animadas.",
-  "tipo": "show"
+  "tipo": "show",
+  "emoji": "🎷"
  },
  {
   "id": "n3107981695",
@@ -747,7 +782,8 @@
   ],
   "musica": "Jazz e instrumental ao vivo",
   "dica": "A entrada é discreta: procure o portão do estacionamento.",
-  "tipo": "show"
+  "tipo": "show",
+  "emoji": "🎹"
  },
  {
   "id": "n5082206769",
@@ -768,7 +804,8 @@
   ],
   "musica": "MPB e música brasileira ao vivo",
   "dica": "Os shows esgotam: garanta ingresso antes.",
-  "tipo": "show"
+  "tipo": "show",
+  "emoji": "🎭"
  },
  {
   "id": "v45b9c299-4bc3-48d9-9390-ced5da593215",
@@ -787,7 +824,8 @@
    "comer_bem"
   ],
   "musica": "Jazz ao vivo",
-  "dica": "Peça mesa no salão do palco."
+  "dica": "Peça mesa no salão do palco.",
+  "emoji": "🎻"
  },
  {
   "id": "vb68246a3-4636-49bd-9d84-2dba2f923315",
@@ -807,7 +845,8 @@
    "drinks"
   ],
   "musica": "Jazz e bossa ao vivo",
-  "dica": "O traje é mais arrumado: vá bem vestido."
+  "dica": "O traje é mais arrumado: vá bem vestido.",
+  "emoji": "🎙️"
  },
  {
   "id": "v20865ec6-358c-4a31-8a8a-b9420e36730a",
@@ -830,7 +869,8 @@
   "musica": "DJs, pop e eletrônico",
   "dica": "Suba até o rooftop e depois desça para o karaokê.",
   "instagram": "https://www.instagram.com/tokyo.sp/",
-  "tipo": "balada"
+  "tipo": "balada",
+  "emoji": "🗼"
  },
  {
   "id": "v4f2267ea-2a87-4e9d-9702-0ac3cb92ea2b",
@@ -851,7 +891,8 @@
   ],
   "musica": "Techno e house",
   "dica": "Compre ingresso antecipado e chegue depois da 1h.",
-  "instagram": "https://www.instagram.com/dedgesp/"
+  "instagram": "https://www.instagram.com/dedgesp/",
+  "emoji": "🪩"
  },
  {
   "id": "w424630894",
@@ -870,7 +911,8 @@
    "agitado"
   ],
   "musica": "Shows e festas variadas",
-  "dica": "Só abre em dia de evento: confira a agenda."
+  "dica": "Só abre em dia de evento: confira a agenda.",
+  "emoji": "💎"
  },
  {
   "id": "n2981644654",
@@ -890,7 +932,8 @@
    "grupo"
   ],
   "musica": "Shows variados",
-  "dica": "Só abre em dia de show."
+  "dica": "Só abre em dia de show.",
+  "emoji": "🔊"
  },
  {
   "id": "v8416b00a-6505-4b0f-86e6-585cf00e94ae",
@@ -910,7 +953,8 @@
    "grupo"
   ],
   "musica": "Sertanejo ao vivo",
-  "dica": "Vá de bota se tiver: o clima é de rodeio."
+  "dica": "Vá de bota se tiver: o clima é de rodeio.",
+  "emoji": "🤠"
  },
  {
   "id": "n2390828972",
@@ -931,7 +975,8 @@
   ],
   "musica": "Pop, indie e rock",
   "dica": "Boa para aniversário em grupo.",
-  "instagram": "https://www.instagram.com/blitzhaus/"
+  "instagram": "https://www.instagram.com/blitzhaus/",
+  "emoji": "⚡"
  },
  {
   "id": "v4dada995-6546-4d17-9b27-10ad6fa85789",
@@ -951,7 +996,8 @@
    "lgbt"
   ],
   "musica": "House, pop e disco",
-  "dica": "O terraço é o melhor lugar para respirar entre uma pista e outra."
+  "dica": "O terraço é o melhor lugar para respirar entre uma pista e outra.",
+  "emoji": "🦁"
  },
  {
   "id": "vada5abb0-d149-4eaa-8361-86fdef24bc29",
@@ -971,7 +1017,8 @@
   ],
   "musica": "Disco, house e brasilidades",
   "dica": "Chega a lotar: vá cedo para garantir entrada.",
-  "tipo": "balada"
+  "tipo": "balada",
+  "emoji": "🕺"
  },
  {
   "id": "v52424b88-cc8b-4bbd-a880-7668dd5433c4",
@@ -991,7 +1038,8 @@
    "agitado"
   ],
   "musica": "Techno e house",
-  "dica": "As festas variam muito: escolha pela programação."
+  "dica": "As festas variam muito: escolha pela programação.",
+  "emoji": "🌀"
  },
  {
   "id": "w1171316461",
@@ -1012,7 +1060,8 @@
   ],
   "musica": "Brasilidades, reggae e forró",
   "dica": "Confira a agenda: cada noite tem um estilo.",
-  "instagram": "https://www.instagram.com/mundopensante/"
+  "instagram": "https://www.instagram.com/mundopensante/",
+  "emoji": "🌍"
  },
  {
   "id": "n5082535321",
@@ -1032,7 +1081,8 @@
    "tarde"
   ],
   "musica": "DJs de vinil",
-  "dica": "Sábado à tarde é o melhor dia."
+  "dica": "Sábado à tarde é o melhor dia.",
+  "emoji": "💿"
  },
  {
   "id": "v7d98d1fb-e253-450e-80eb-4ca94119cf17",
@@ -1052,7 +1102,8 @@
   ],
   "musica": "DJs e vinil",
   "dica": "Boa pedida para quem quer ouvir som bom sem ir à balada.",
-  "instagram": "https://www.instagram.com/caracolbar/"
+  "instagram": "https://www.instagram.com/caracolbar/",
+  "emoji": "🐌"
  },
  {
   "id": "v6febf00a-6b14-47f7-93ff-3e83b6860827",
@@ -1072,7 +1123,8 @@
   ],
   "musica": "Vinil: jazz, soul e city pop",
   "dica": "Vá cedo para sentar perto do som.",
-  "instagram": "https://www.instagram.com/domobarsp/"
+  "instagram": "https://www.instagram.com/domobarsp/",
+  "emoji": "🎧"
  },
  {
   "id": "v7f1fe53e-e4fe-41c4-beec-bc41cd5ff84e",
@@ -1092,7 +1144,8 @@
   ],
   "musica": "DJs variados",
   "dica": "Bom para emendar depois de um jantar no Centro.",
-  "instagram": "https://www.instagram.com/matizbarsp/"
+  "instagram": "https://www.instagram.com/matizbarsp/",
+  "emoji": "🎨"
  },
  {
   "id": "v2ac84472-5b9b-4e88-9960-37cf95f4909b",
@@ -1111,7 +1164,8 @@
    "date"
   ],
   "musica": "Vinil",
-  "dica": "Sente perto do balcão para acompanhar a seleção."
+  "dica": "Sente perto do balcão para acompanhar a seleção.",
+  "emoji": "📻"
  },
  {
   "id": "n4985185141",
@@ -1131,7 +1185,8 @@
   ],
   "musica": "Vinil e hi-fi",
   "dica": "É pequeno: vale reservar.",
-  "instagram": "https://www.instagram.com/formosahifi/"
+  "instagram": "https://www.instagram.com/formosahifi/",
+  "emoji": "🎚️"
  },
  {
   "id": "n1973286167",
@@ -1153,7 +1208,8 @@
   "dica": "Peça a régua de degustação.",
   "instagram": "https://www.instagram.com/cervejarianacional/",
   "horario": "Mo-Fr 17:00-24:00; Sa 12:00-01:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🍺"
  },
  {
   "id": "n4528907393",
@@ -1173,7 +1229,8 @@
    "tarde"
   ],
   "musica": "Sem música alta",
-  "dica": "Peça indicação: a equipe entende do assunto."
+  "dica": "Peça indicação: a equipe entende do assunto.",
+  "emoji": "🍻"
  },
  {
   "id": "w1125862168",
@@ -1192,7 +1249,8 @@
    "tarde"
   ],
   "musica": "Rock",
-  "dica": "Para quem gosta de IPA."
+  "dica": "Para quem gosta de IPA.",
+  "emoji": "🐶"
  },
  {
   "id": "n10055045999",
@@ -1212,7 +1270,8 @@
   ],
   "musica": "Rock e indie",
   "dica": "Experimente as sazonais.",
-  "instagram": "https://www.instagram.com/trilhacervejaria/"
+  "instagram": "https://www.instagram.com/trilhacervejaria/",
+  "emoji": "🥾"
  },
  {
   "id": "n4562144589",
@@ -1231,7 +1290,8 @@
    "tranquilo"
   ],
   "musica": "Rock",
-  "dica": "Bom para um chope depois do trabalho."
+  "dica": "Bom para um chope depois do trabalho.",
+  "emoji": "🍯"
  },
  {
   "id": "v7fe8477f-aaaa-496d-bafc-e063ca3fca8b",
@@ -1251,7 +1311,8 @@
    "tarde"
   ],
   "musica": "Rock e pop",
-  "dica": "O terraço é disputado em fim de tarde."
+  "dica": "O terraço é disputado em fim de tarde.",
+  "emoji": "🪿"
  },
  {
   "id": "v3cca0ebc-cbea-457a-ba97-57ca1cedc83c",
@@ -1273,7 +1334,8 @@
   "dica": "Carregue o cartão e prove doses pequenas de vários rótulos.",
   "instagram": "https://www.instagram.com/bardega_winebar/",
   "horario": "Tu-Sa 18:30-01:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🍷"
  },
  {
   "id": "vc3b92f0a-2681-4796-99bf-6a11b35289d8",
@@ -1293,7 +1355,8 @@
   ],
   "musica": "Ambiente",
   "dica": "A carta muda sempre: peça sugestão.",
-  "instagram": "https://www.instagram.com/beverino.vinhos/"
+  "instagram": "https://www.instagram.com/beverino.vinhos/",
+  "emoji": "🍇"
  },
  {
   "id": "n4756120622",
@@ -1314,7 +1377,8 @@
   "musica": "Sem música alta",
   "dica": "Sente no balcão e peça o takoyaki.",
   "instagram": "https://www.instagram.com/izakayaissa/",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🏮"
  },
  {
   "id": "n12840806701",
@@ -1334,7 +1398,8 @@
    "classico"
   ],
   "musica": "Sem música",
-  "dica": "Leve dinheiro e paciência: são poucos lugares."
+  "dica": "Leve dinheiro e paciência: são poucos lugares.",
+  "emoji": "🍙"
  },
  {
   "id": "vd77f7850-bfc0-413f-b886-8ad7653aef3f",
@@ -1354,7 +1419,8 @@
    "madrugada"
   ],
   "musica": "Karaokê",
-  "dica": "Vá em grupo e chegue cedo para pegar mesa."
+  "dica": "Vá em grupo e chegue cedo para pegar mesa.",
+  "emoji": "🎤"
  },
  {
   "id": "vf5a28a07-bacf-4626-aa16-c645d72ee0a2",
@@ -1373,7 +1439,8 @@
    "grupo"
   ],
   "musica": "Rock e pop ao vivo",
-  "dica": "Confira a programação da semana."
+  "dica": "Confira a programação da semana.",
+  "emoji": "🙏"
  },
  {
   "id": "w423736188",
@@ -1392,7 +1459,8 @@
    "grupo"
   ],
   "musica": "Rock ao vivo",
-  "dica": "Boa opção para depois do trabalho."
+  "dica": "Boa opção para depois do trabalho.",
+  "emoji": "🎸"
  },
  {
   "id": "n5266750521",
@@ -1413,7 +1481,8 @@
   ],
   "musica": "Rock ao vivo",
   "dica": "Tem banda quase toda noite.",
-  "instagram": "https://www.instagram.com/omalleysbar/"
+  "instagram": "https://www.instagram.com/omalleysbar/",
+  "emoji": "☘️"
  },
  {
   "id": "v62e2739a-1133-4c83-8c44-f86add3e092a",
@@ -1432,7 +1501,8 @@
    "agitado"
   ],
   "musica": "Rock e pop ao vivo",
-  "dica": "As noites de banda enchem cedo."
+  "dica": "As noites de banda enchem cedo.",
+  "emoji": "🏉"
  },
  {
   "id": "vd529ef9e-3385-485c-a8a7-dc8263095274",
@@ -1450,7 +1520,8 @@
    "grupo"
   ],
   "musica": "Rock",
-  "dica": "Bom para ver jogo."
+  "dica": "Bom para ver jogo.",
+  "emoji": "👑"
  },
  {
   "id": "v68f8d592-f859-4b15-8378-7cfd5f867420",
@@ -1473,7 +1544,8 @@
   "dica": "Fica aberto até tarde na sexta e no sábado.",
   "instagram": "https://www.instagram.com/finnegansoficial/",
   "horario": "Su,Mo 16:00-23:30; Tu,We 16:00-24:00; Th 16:00-01:00; Fr,Sa 16:00-03:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🍀"
  },
  {
   "id": "w621005163",
@@ -1493,7 +1565,8 @@
    "tarde"
   ],
   "musica": "Sem música alta",
-  "dica": "Peça o dadinho de tapioca e encare a fila no fim de semana."
+  "dica": "Peça o dadinho de tapioca e encare a fila no fim de semana.",
+  "emoji": "🍲"
  },
  {
   "id": "w1271254778",
@@ -1513,7 +1586,8 @@
    "date"
   ],
   "musica": "Sem música alta",
-  "dica": "A fila é longa: vá fora do horário de pico."
+  "dica": "A fila é longa: vá fora do horário de pico.",
+  "emoji": "🐷"
  },
  {
   "id": "n4490913406",
@@ -1534,7 +1608,8 @@
   "musica": "Jazz e trilhas",
   "dica": "Explore os ambientes antes de escolher onde sentar.",
   "instagram": "https://www.instagram.com/drosophylabar/",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🪰"
  },
  {
   "id": "n4305213694",
@@ -1555,7 +1630,8 @@
   ],
   "musica": "DJs em alguns dias",
   "dica": "As mesas da praça são o melhor do lugar.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "⛱️"
  },
  {
   "id": "n4513977189",
@@ -1575,7 +1651,8 @@
   ],
   "musica": "MPB e pop",
   "dica": "Vá de dia para aproveitar o jardim.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🥭"
  },
  {
   "id": "v1737577b-5cc9-4f3f-a484-69a36497e109",
@@ -1595,7 +1672,8 @@
    "tarde"
   ],
   "musica": "Samba e pop",
-  "dica": "Bom para ver o movimento da Vila."
+  "dica": "Bom para ver o movimento da Vila.",
+  "emoji": "🏖️"
  },
  {
   "id": "n6681941782",
@@ -1614,7 +1692,8 @@
    "agitado"
   ],
   "musica": "Samba e MPB",
-  "dica": "Dá para ir em turma grande."
+  "dica": "Dá para ir em turma grande.",
+  "emoji": "🐉"
  },
  {
   "id": "n2827623088",
@@ -1634,7 +1713,8 @@
   ],
   "musica": "Sem música alta",
   "dica": "Peça a pizza de massa fina.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "🍢"
  },
  {
   "id": "n4400464789",
@@ -1653,7 +1733,8 @@
    "cerveja"
   ],
   "musica": "Pop e sertanejo",
-  "dica": "Lota depois dos jogos e nos fins de semana."
+  "dica": "Lota depois dos jogos e nos fins de semana.",
+  "emoji": "🍉"
  },
  {
   "id": "v58392790-a181-4ae8-b880-9bedab89569b",
@@ -1672,7 +1753,8 @@
   ],
   "musica": "Jazz",
   "dica": "Peça um drink fora da carta ao bartender.",
-  "sem_site": true
+  "sem_site": true,
+  "emoji": "⚗️"
  },
  {
   "id": "v6d72d6dd-339d-42fa-b9f7-c04615ddd59d",
@@ -1692,7 +1774,8 @@
   ],
   "musica": "Brasilidades",
   "dica": "Comece pelo vermute da casa com tônica.",
-  "instagram": "https://www.instagram.com/trincabar/"
+  "instagram": "https://www.instagram.com/trincabar/",
+  "emoji": "🫒"
  },
  {
   "id": "v9e9512b8-e585-4a01-8dfe-63e7c1fb9347",
@@ -1712,7 +1795,8 @@
    "grupo"
   ],
   "musica": "Pop, funk e eletrônico",
-  "dica": "Chegue cedo: a fila cresce depois das 22h."
+  "dica": "Chegue cedo: a fila cresce depois das 22h.",
+  "emoji": "⛽"
  },
  {
   "id": "vd3ad145e-4136-4e11-9408-4801facf8bce",
@@ -1733,7 +1817,8 @@
   ],
   "musica": "Pop, funk e eletrônico",
   "dica": "O jardim é o melhor ambiente para conversar.",
-  "sem_site": true
+  "sem_site": true,
+  "emoji": "🏠"
  },
  {
   "id": "v42b0c64f-c864-4faf-947b-ccc55c817718",
@@ -1754,7 +1839,8 @@
   ],
   "musica": "Pop, funk e house",
   "dica": "Nome na lista ajuda a entrar mais rápido.",
-  "instagram": "https://www.instagram.com/selva.011/"
+  "instagram": "https://www.instagram.com/selva.011/",
+  "emoji": "🌴"
  },
  {
   "id": "n4919837924",
@@ -1776,7 +1862,8 @@
   "musica": "Música árabe e brasileira ao vivo",
   "dica": "Peça a esfiha e veja a programação.",
   "horario": "Su 18:30-24:00; Tu-Th 18:30-00:30; Fr,Sa 18:30-02:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🧆"
  },
  {
   "id": "vc7811400-2a8b-4926-8048-6654e39008bc",
@@ -1796,7 +1883,8 @@
   ],
   "musica": "MPB e jazz ao vivo",
   "dica": "Veja a agenda e reserve mesa.",
-  "tipo": "show"
+  "tipo": "show",
+  "emoji": "🎼"
  },
  {
   "id": "v0672fb0b-d2e5-4a5d-81af-32690b2dfe42",
@@ -1815,7 +1903,8 @@
    "grupo"
   ],
   "musica": "MPB e música brasileira ao vivo",
-  "dica": "Só abre em dia de show."
+  "dica": "Só abre em dia de show.",
+  "emoji": "🌿"
  },
  {
   "id": "v2b5d3a52-65c3-4d66-a82f-2ed99a2c1145",
@@ -1834,7 +1923,8 @@
    "musica_ao_vivo"
   ],
   "musica": "Brasilidades e indie",
-  "dica": "Confira a festa da noite antes de ir."
+  "dica": "Confira a festa da noite antes de ir.",
+  "emoji": "🎛️"
  },
  {
   "id": "ve9b9b44a-d1c8-4bc6-9431-a269fce39d9c",
@@ -1853,7 +1943,8 @@
    "agitado"
   ],
   "musica": "Brasilidades",
-  "dica": "Bom ponto de partida para a noite no Centro."
+  "dica": "Bom ponto de partida para a noite no Centro.",
+  "emoji": "🍹"
  },
  {
   "id": "n6620934167",
@@ -1873,7 +1964,8 @@
   ],
   "musica": "Sem música alta",
   "dica": "Boa pedida para um almoço de sábado que vira tarde.",
-  "tipo": "bar"
+  "tipo": "bar",
+  "emoji": "👴"
  },
  {
   "id": "n11841705127",
@@ -1892,7 +1984,8 @@
    "agitado"
   ],
   "musica": "Samba e MPB",
-  "dica": "Fica animado no fim de semana."
+  "dica": "Fica animado no fim de semana.",
+  "emoji": "📰"
  },
  {
   "id": "w1101494391",
@@ -1915,7 +2008,8 @@
   "dica": "A picanha na chapa é para dividir.",
   "instagram": "https://www.instagram.com/bardojuarez/",
   "horario": "Mo-Su 12:00-01:00",
-  "horario_fonte": "site oficial, 21/12/2026"
+  "horario_fonte": "site oficial, 21/12/2026",
+  "emoji": "🥩"
  },
  {
   "id": "vf99da779-17dc-41ad-b7bd-373c551a93c7",
@@ -1934,7 +2028,8 @@
    "tranquilo"
   ],
   "musica": "Piano e jazz",
-  "dica": "Bom para um drink antes de subir ao Seen."
+  "dica": "Bom para um drink antes de subir ao Seen.",
+  "emoji": "🥂"
  },
  {
   "id": "vc0731226-7dc0-4399-806d-d4877d6f5b21",
@@ -1954,7 +2049,8 @@
    "grupo"
   ],
   "musica": "DJ",
-  "dica": "Prove uma variação da casa antes do clássico."
+  "dica": "Prove uma variação da casa antes do clássico.",
+  "emoji": "🍊"
  },
  {
   "id": "n6736650585",
@@ -1974,7 +2070,8 @@
    "grupo"
   ],
   "musica": "Pop e rock ao vivo",
-  "dica": "A banda começa mais tarde: jante antes."
+  "dica": "A banda começa mais tarde: jante antes.",
+  "emoji": "🤘"
  },
  {
   "id": "v75946684-a1b7-466e-ab87-5c1c7dc6cf18",
@@ -1993,7 +2090,8 @@
    "tarde"
   ],
   "musica": "Rock",
-  "dica": "Peça a régua para provar vários."
+  "dica": "Peça a régua para provar vários.",
+  "emoji": "🐻"
  },
  {
   "id": "w1464963608",
@@ -2013,6 +2111,7 @@
    "drinks"
   ],
   "musica": "DJs",
-  "dica": "Melhor em dia de sol."
+  "dica": "Melhor em dia de sol.",
+  "emoji": "🌳"
  }
 ]
