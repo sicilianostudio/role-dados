@@ -285,7 +285,7 @@
  {
   "id": "n13854678393",
   "nome": "Veloso",
-  "desc": "Boteco da Vila Mariana famoso pela coxinha e pelas caipirinhas, sempre com fila na calçada.",
+  "desc": "Boteco de esquina numa pracinha da Vila Mariana, aberto em 2005 e famoso pela coxinha com catupiry e pelas caipirinhas de fruta. Tem poucas mesas, então a calçada vira extensão do bar.",
   "notas": [
    4,
    4,
@@ -300,11 +300,23 @@
    "comer_bem"
   ],
   "musica": "Sem música",
-  "dica": "Chegue antes das 19h e peça a coxinha e a caipirinha de tangerina com pimenta.",
+  "dica": "Chegue perto da abertura: quem chega tarde espera em pé na calçada, de copo na mão.",
   "instagram": "https://www.instagram.com/velosobar/",
   "horario": "Tu-Th 17:00-23:30; Fr 17:00-23:45; Sa 15:00-23:45; Su 15:00-22:00",
   "horario_fonte": "site oficial, 21/12/2026",
-  "tipo": "bar"
+  "tipo": "bar",
+  "ficha": {
+   "pedir": [
+    "Coxinha de frango com catupiry",
+    "Caipirinha de tangerina com pimenta dedo-de-moça",
+    "Caipirinha de jabuticaba",
+    "Bolinho de bacalhau"
+   ],
+   "quando": "Na abertura, para pegar mesa. No fim de semana a espera é maior.",
+   "fila": "Costuma ter espera. São cerca de 14 mesas e a galera aguarda bebendo na calçada.",
+   "ambiente": "Boteco de esquina, salão pequeno e pracinha de paralelepípedo na frente.",
+   "desde": "2005"
+  }
  },
  {
   "id": "n2869109090",
