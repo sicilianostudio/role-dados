@@ -17,6 +17,13 @@ try:
 except (OSError, ValueError):
     CURADORIA = {}
 
+# Seleção do Rolê: backend/selecao.json (lugares escolhidos à mão, com descrição, notas e tags).
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "selecao.json"), encoding="utf-8") as _f:
+        SELECAO = {c["id"]: c for c in json.load(_f)}
+except (OSError, ValueError):
+    SELECAO = {}
+
 KIND_EMOJI = {
     "bar": "🍺", "balada": "🪩", "show": "🎶", "cervejaria": "🍻", "vinho": "🍷", "karaoke": "🎤",
     "jogos": "🎳", "restaurante": "🍽️", "cafe": "☕", "padaria": "🥖", "doce": "🍰",
@@ -231,6 +238,20 @@ def record(p):
     for k, val in pairs:
         if val:
             r[k] = val
+    pick = SELECAO.get(p["id"])
+    if pick:
+        r["pk"] = 1
+        r["d"] = pick["desc"]
+        r["sc"] = pick["notas"]          # cool, agito, romance, preço, conversa (1 a 5)
+        r["tg"] = pick["tags"]
+        for k, src in (("mu", "musica"), ("tp", "dica"), ("ig", "instagram"), ("h", "horario"), ("hs", "horario_fonte")):
+            if pick.get(src):
+                r[k] = pick[src]
+        if pick.get("tipo"):
+            r["k"] = pick["tipo"]
+        if pick.get("sem_site"):
+            r.pop("w", None)
+        r.pop("ch", None)
     flags = [k for k, cond in (("lm", t.get("live_music") == "yes"), ("os", t.get("outdoor_seating") == "yes"),
                                 ("rs", t.get("reservation") in ("yes", "recommended")), ("dg", t.get("dog") == "yes"),
                                 ("ck", t.get("cocktails") == "yes")) if cond]

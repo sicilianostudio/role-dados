@@ -300,6 +300,8 @@ def write_app(allp, updated, license_text, status):
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     status["app_size_mb"] = round(os.path.getsize(OUT_APP) / 1e6, 2)
     status["app_vibes"] = dict(sorted(vibes.items(), key=lambda kv: -kv[1]))
+    status["app_picks"] = sum(1 for r in recs if r.get("pk"))
+    status["app_picks_missing"] = sorted(set(app_export.SELECAO) - {p["id"] for p in allp})[:50]
 
 
 def main():

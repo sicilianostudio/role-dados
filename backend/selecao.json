@@ -1,0 +1,2006 @@
+[
+ {
+  "id": "n2558589778",
+  "nome": "SubAstor",
+  "desc": "Speakeasy no subsolo do Astor, um dos bares de coquetel mais respeitados do país. Luz baixa, balcão comprido e carta autoral que muda sempre.",
+  "notas": [
+   5,
+   3,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "hype",
+   "classico"
+  ],
+  "musica": "Jazz e soul baixinho",
+  "dica": "Chegue cedo ou reserve: a fila da escada cresce depois das 21h.",
+  "instagram": "https://www.instagram.com/subastor/"
+ },
+ {
+  "id": "n12356948989",
+  "nome": "Guilhotina Bar",
+  "desc": "Coquetelaria premiada em Pinheiros, com balcão disputado e drinks autorais criativos. Lota todos os dias.",
+  "notas": [
+   5,
+   4,
+   3,
+   4,
+   3
+  ],
+  "tags": [
+   "drinks",
+   "hype",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Pop e indie",
+  "dica": "Vá em dia de semana para conseguir lugar no balcão.",
+  "instagram": "https://www.instagram.com/guilhotinabar/"
+ },
+ {
+  "id": "n6481658285",
+  "nome": "Bar dos Arcos",
+  "desc": "Bar no subsolo do Theatro Municipal, entre os arcos de pedra da fundação do prédio. Um dos cenários mais bonitos da cidade.",
+  "notas": [
+   5,
+   3,
+   5,
+   4,
+   4
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "turistao",
+   "hype"
+  ],
+  "musica": "DJ e jazz",
+  "dica": "Combine com um espetáculo no Municipal ou um jantar no Centro."
+ },
+ {
+  "id": "n4528895691",
+  "nome": "Tan Tan Noddle Bar",
+  "desc": "Balcão de inspiração asiática com coquetéis afiados e comida para dividir. Pequeno, barulhento e sempre cheio.",
+  "notas": [
+   5,
+   4,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "comer_bem",
+   "hype"
+  ],
+  "musica": "Hip hop e soul",
+  "dica": "Peça os drinks da casa e algo para beliscar no balcão."
+ },
+ {
+  "id": "v98e95885-0666-49a6-b56e-ec4640ed9bbc",
+  "nome": "Caledonia Whisky & Co.",
+  "desc": "Bar e loja dedicados ao whisky, com centenas de rótulos e gente que sabe explicar cada um.",
+  "notas": [
+   4,
+   2,
+   4,
+   4,
+   5
+  ],
+  "tags": [
+   "drinks",
+   "tranquilo",
+   "date"
+  ],
+  "musica": "Rock clássico baixo",
+  "dica": "Peça uma degustação guiada se quiser conhecer estilos diferentes."
+ },
+ {
+  "id": "vfc133b2b-20db-4d98-b170-71cd470ebab7",
+  "nome": "Guarita Bar",
+  "desc": "Bar pequeno e sem frescura em Pinheiros, queridinho de bartenders. Drinks bem feitos a preço honesto.",
+  "notas": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "drinks",
+   "grupo",
+   "agitado"
+  ],
+  "musica": "Rock e indie",
+  "dica": "A calçada vira extensão do bar nas noites cheias.",
+  "instagram": "https://www.instagram.com/guaritabar/"
+ },
+ {
+  "id": "n13450313101",
+  "nome": "Fel",
+  "desc": "Bar minúsculo no térreo do Copan dedicado a coquetéis clássicos esquecidos. Poucos lugares e muito capricho.",
+  "notas": [
+   5,
+   2,
+   5,
+   4,
+   5
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "classico",
+   "tranquilo"
+  ],
+  "musica": "Jazz",
+  "dica": "São poucos bancos: vá cedo e sem grupo grande.",
+  "instagram": "https://www.instagram.com/fel.sp/"
+ },
+ {
+  "id": "v03b973bf-481c-4e79-9f64-3f4445607048",
+  "nome": "Infini Bar",
+  "desc": "Bar de coquetéis no Centro com clima intimista e carta autoral.",
+  "notas": [
+   4,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "date",
+   "drinks"
+  ],
+  "musica": "Variado",
+  "dica": "Bom para esticar depois de um jantar no Centro.",
+  "instagram": "https://www.instagram.com/infini.bar/"
+ },
+ {
+  "id": "n11403815602",
+  "nome": "Sylvester",
+  "desc": "Bar de bairro em Pinheiros com drinks clássicos e clima descontraído.",
+  "notas": [
+   3,
+   3,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "grupo"
+  ],
+  "musica": "Variado",
+  "dica": "Bom para começar a noite antes de seguir por Pinheiros."
+ },
+ {
+  "id": "v4785338c-afee-423a-a4e4-446c27891b83",
+  "nome": "Picco",
+  "desc": "Bar e pizzaria de fermentação natural em Pinheiros, com coquetéis autorais e balcão animado.",
+  "notas": [
+   4,
+   4,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "comer_bem",
+   "grupo"
+  ],
+  "musica": "DJ aos fins de semana",
+  "dica": "Divida uma pizza no balcão antes dos drinks.",
+  "instagram": "https://www.instagram.com/o.picco/",
+  "horario": "Tu-Su 18:00-24:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "n7004330307",
+  "nome": "Bar Astor",
+  "desc": "Clássico da Vila Madalena com cara de bar dos anos 50, chope bem tirado e picadinho famoso.",
+  "notas": [
+   4,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "classico",
+   "date",
+   "comer_bem",
+   "drinks"
+  ],
+  "musica": "Jazz e bossa",
+  "dica": "O picadinho é o pedido da casa."
+ },
+ {
+  "id": "n1738042648",
+  "nome": "Bar Original",
+  "desc": "Bar de chope tradicional em Moema, com decoração de boteco antigo e petiscos clássicos.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "classico",
+   "cerveja",
+   "grupo",
+   "raiz"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Chope e bolinho de bacalhau no fim de tarde.",
+  "instagram": "https://www.instagram.com/baroriginal/"
+ },
+ {
+  "id": "w1180734344",
+  "nome": "Pirajá",
+  "desc": "Boteco de inspiração carioca em Pinheiros, com chope gelado e petiscos de respeito.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "classico",
+   "tarde"
+  ],
+  "musica": "Samba e MPB",
+  "dica": "Vá no sábado à tarde e peça o bolinho de abóbora com carne seca."
+ },
+ {
+  "id": "n2098302406",
+  "nome": "Bar Brahma",
+  "desc": "Na esquina da Ipiranga com a São João, é o bar mais famoso do Centro, com shows de samba e MPB.",
+  "notas": [
+   3,
+   4,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "turistao",
+   "musica_ao_vivo",
+   "classico",
+   "grupo"
+  ],
+  "musica": "Samba e MPB ao vivo",
+  "dica": "Confira a programação: os shows costumam ter couvert."
+ },
+ {
+  "id": "n13854678393",
+  "nome": "Veloso",
+  "desc": "Boteco da Vila Mariana famoso pela coxinha e pelas caipirinhas, sempre com fila na calçada.",
+  "notas": [
+   4,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "raiz",
+   "cerveja",
+   "grupo",
+   "comer_bem"
+  ],
+  "musica": "Sem música",
+  "dica": "Chegue antes das 19h e peça a coxinha e a caipirinha de tangerina com pimenta.",
+  "instagram": "https://www.instagram.com/velosobar/",
+  "horario": "Tu-Th 17:00-23:30; Fr 17:00-23:45; Sa 15:00-23:45; Su 15:00-22:00",
+  "horario_fonte": "site oficial, 21/12/2026",
+  "tipo": "bar"
+ },
+ {
+  "id": "n2869109090",
+  "nome": "São Cristóvão",
+  "desc": "Bar da Vila Madalena forrado de camisas e relíquias de futebol do teto ao chão.",
+  "notas": [
+   4,
+   3,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "classico",
+   "grupo",
+   "cerveja",
+   "comer_bem"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Ótimo para ver jogo ou levar quem ama futebol.",
+  "tipo": "bar"
+ },
+ {
+  "id": "n2622533015",
+  "nome": "Filial Bar",
+  "desc": "Boteco clássico da Vila Madalena, de garçons antigos e cozinha aberta até tarde.",
+  "notas": [
+   3,
+   3,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "raiz",
+   "classico",
+   "madrugada",
+   "grupo"
+  ],
+  "musica": "Sem música",
+  "dica": "Um dos poucos lugares bons para comer de madrugada na Vila."
+ },
+ {
+  "id": "n13062344208",
+  "nome": "Empanadas Bar",
+  "desc": "Ponto de encontro histórico da Vila Madalena, de mesas na calçada, cerveja e empanadas.",
+  "notas": [
+   3,
+   4,
+   2,
+   2,
+   3
+  ],
+  "tags": [
+   "raiz",
+   "cerveja",
+   "grupo",
+   "agitado"
+  ],
+  "musica": "Sem música",
+  "dica": "Peça empanada de carne e cerveja de garrafa."
+ },
+ {
+  "id": "va1e77a6c-950a-47b8-947a-06dc1de9ba5e",
+  "nome": "Mercearia São Pedro",
+  "desc": "Mistura de mercearia, livraria e boteco na Vila Madalena, reduto de escritores e jornalistas.",
+  "notas": [
+   4,
+   3,
+   3,
+   2,
+   4
+  ],
+  "tags": [
+   "raiz",
+   "classico",
+   "cerveja",
+   "grupo"
+  ],
+  "musica": "Sem música",
+  "dica": "Tem prato feito bom e barato no almoço."
+ },
+ {
+  "id": "v635e13b2-a53f-4d8f-a431-fb80fa77c90f",
+  "nome": "Bar do Luiz Fernandes",
+  "desc": "Boteco de família em Santana, referência em bolinhos e petiscos de boteco.",
+  "notas": [
+   4,
+   3,
+   2,
+   2,
+   4
+  ],
+  "tags": [
+   "raiz",
+   "comer_bem",
+   "cerveja",
+   "grupo"
+  ],
+  "musica": "Sem música",
+  "dica": "O bolinho de carne é obrigatório."
+ },
+ {
+  "id": "v03e99340-823c-41f9-8d98-7d5e35df1a64",
+  "nome": "Boca de Ouro Bar",
+  "desc": "Bar pequeno em Pinheiros com balcão, coquetéis clássicos e comida de boteco bem feita.",
+  "notas": [
+   4,
+   3,
+   4,
+   3,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "date",
+   "comer_bem"
+  ],
+  "musica": "Soul e brasilidades",
+  "dica": "Sente no balcão e peça o bolovo."
+ },
+ {
+  "id": "v2de88ac1-be55-4f5c-a6df-1770932d8680",
+  "nome": "Cama de Gato",
+  "desc": "Bar no Centro com clima de inferninho descolado, pista pequena e público diverso.",
+  "notas": [
+   4,
+   5,
+   3,
+   2,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "dancar",
+   "lgbt",
+   "madrugada"
+  ],
+  "musica": "DJ, pop e brasilidades",
+  "dica": "Enche tarde: o auge é depois da meia-noite."
+ },
+ {
+  "id": "n4528920989",
+  "nome": "Bar da Dona Onça",
+  "desc": "No térreo do Copan, a chef Janaína Torres serve cozinha brasileira de alma, com bons drinks.",
+  "notas": [
+   5,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "comer_bem",
+   "date",
+   "classico",
+   "turistao"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Reserve e emende com um passeio pelo Copan."
+ },
+ {
+  "id": "v73ffe588-2db0-4f79-9b00-a5ba15b6790f",
+  "nome": "Riviera Bar",
+  "desc": "Bar histórico na esquina da Paulista com a Consolação, com balcão em curva e vista para a avenida.",
+  "notas": [
+   4,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "classico",
+   "date",
+   "drinks",
+   "madrugada"
+  ],
+  "musica": "Jazz e DJ",
+  "dica": "Peça um lugar no mezanino, de frente para o janelão."
+ },
+ {
+  "id": "v88cc9e13-dd85-4dde-bb8b-7d4e58e8d963",
+  "nome": "Balcão",
+  "desc": "Um único balcão sinuoso de 25 metros atravessa o salão: todo mundo senta lado a lado.",
+  "notas": [
+   4,
+   2,
+   4,
+   3,
+   5
+  ],
+  "tags": [
+   "date",
+   "classico",
+   "tranquilo"
+  ],
+  "musica": "Jazz baixo",
+  "dica": "Perfeito para ir a dois e conversar."
+ },
+ {
+  "id": "v4769e80c-76cc-45e9-abe5-cfb60fcdb20d",
+  "nome": "Ó do Borogodó",
+  "desc": "Casa de samba e choro de Pinheiros, pequena, quente e sempre lotada de gente dançando.",
+  "notas": [
+   5,
+   5,
+   3,
+   2,
+   1
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "raiz",
+   "agitado"
+  ],
+  "musica": "Samba e choro ao vivo",
+  "dica": "Chegue antes do show começar: depois, só em pé e apertado."
+ },
+ {
+  "id": "v03a45572-e075-4fe0-aa5c-e07d52ba0f1b",
+  "nome": "Vaca Véia",
+  "desc": "Bar animado no Itaim, de público jovem, chope e petiscos.",
+  "notas": [
+   3,
+   4,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "grupo",
+   "cerveja"
+  ],
+  "musica": "Pop e sertanejo",
+  "dica": "Fica cheio de quinta a sábado."
+ },
+ {
+  "id": "v6ad317d7-c2a1-449f-907d-b67eb8424a5a",
+  "nome": "Bar do Cofre",
+  "desc": "Dentro do antigo cofre do Banespa, no subsolo do Farol Santander. Coquetelaria do SubAstor em cenário de filme.",
+  "notas": [
+   5,
+   3,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "turistao",
+   "hype"
+  ],
+  "musica": "Jazz",
+  "dica": "Reserve com antecedência.",
+  "instagram": "https://www.instagram.com/subastor/"
+ },
+ {
+  "id": "n4918369714",
+  "nome": "Esther Rooftop",
+  "desc": "No topo do Edifício Esther, com vista para a Praça da República e cozinha do chef Olivier Anquier.",
+  "notas": [
+   4,
+   3,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "vista",
+   "date",
+   "comer_bem",
+   "turistao"
+  ],
+  "musica": "Ambiente",
+  "dica": "Vá no fim da tarde para pegar o pôr do sol.",
+  "instagram": "https://www.instagram.com/estherrooftop/",
+  "horario": "Mo-Th 12:00-15:00,18:00-23:00; Fr 12:00-15:00,18:00-24:00; Sa 12:00-24:00; Su 12:00-17:00",
+  "horario_fonte": "site oficial, 21/12/2026",
+  "tipo": "bar"
+ },
+ {
+  "id": "n5278298946",
+  "nome": "Terraço Itália",
+  "desc": "No 41º andar do Edifício Itália, um dos pontos mais altos do Centro. O bar tem piano e a cidade inteira na janela.",
+  "notas": [
+   4,
+   2,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "vista",
+   "date",
+   "classico",
+   "turistao"
+  ],
+  "musica": "Piano ao vivo",
+  "dica": "O piano-bar permite curtir a vista sem jantar completo.",
+  "tipo": "bar"
+ },
+ {
+  "id": "n12469626101",
+  "nome": "Skye",
+  "desc": "Bar na cobertura do Hotel Unique, com piscina vermelha e vista para o Ibirapuera e a Paulista.",
+  "notas": [
+   5,
+   3,
+   5,
+   5,
+   3
+  ],
+  "tags": [
+   "vista",
+   "date",
+   "hype",
+   "turistao"
+  ],
+  "musica": "DJ lounge",
+  "dica": "O pôr do sol é o melhor horário."
+ },
+ {
+  "id": "va299260c-1bd1-482c-9276-b1d35db5f50e",
+  "nome": "Seen - Restaurant & Bar",
+  "desc": "Bar e restaurante no 23º andar do hotel Tivoli Mofarrej, com vista 360° e coquetelaria premiada.",
+  "notas": [
+   5,
+   3,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "vista",
+   "date",
+   "drinks",
+   "hype"
+  ],
+  "musica": "DJ lounge",
+  "dica": "Reserve uma mesa perto da janela.",
+  "instagram": "https://www.instagram.com/SeenSaopaulo/",
+  "horario": "Mo-Sa 19:00-01:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "n5249431521",
+  "nome": "High Line Bar",
+  "desc": "Bar com terraço na Vila Madalena, de clima de balada cedo e público arrumado.",
+  "notas": [
+   3,
+   5,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "dancar",
+   "grupo",
+   "vista"
+  ],
+  "musica": "Pop, funk e eletrônico",
+  "dica": "Lota no fim de tarde de sábado.",
+  "instagram": "https://www.instagram.com/highlinebar/"
+ },
+ {
+  "id": "v940cef77-33b7-4bcd-a6d8-624bcc9a6ad5",
+  "nome": "Blue Note SP",
+  "desc": "Filial paulistana do clube de jazz nova-iorquino, no Conjunto Nacional, com terraço para a Paulista.",
+  "notas": [
+   5,
+   3,
+   5,
+   5,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "date",
+   "turistao"
+  ],
+  "musica": "Jazz, soul e MPB ao vivo",
+  "dica": "Compre ingresso antes e chegue cedo para jantar.",
+  "instagram": "https://www.instagram.com/bluenotesp/",
+  "horario": "Tu-Fr 12:00-01:30; Sa 19:00-02:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "n9969076355",
+  "nome": "Bourbon Street Music Club",
+  "desc": "Casa de shows de Moema inspirada em Nova Orleans, palco de blues, jazz e soul há décadas.",
+  "notas": [
+   4,
+   4,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "classico",
+   "grupo",
+   "dancar"
+  ],
+  "musica": "Blues, jazz e soul ao vivo",
+  "dica": "Veja a agenda: tem noites de tributo bem animadas.",
+  "tipo": "show"
+ },
+ {
+  "id": "n3107981695",
+  "nome": "Jazz Nos Fundos",
+  "desc": "Clube de jazz escondido nos fundos de um estacionamento em Pinheiros. Som sério e clima de porão.",
+  "notas": [
+   5,
+   3,
+   4,
+   3,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "hype",
+   "date"
+  ],
+  "musica": "Jazz e instrumental ao vivo",
+  "dica": "A entrada é discreta: procure o portão do estacionamento.",
+  "tipo": "show"
+ },
+ {
+  "id": "n5082206769",
+  "nome": "Casa de Francisca",
+  "desc": "No Palacete Teresa, no Centro, é uma das casas de música mais bonitas do Brasil, com jantar e shows.",
+  "notas": [
+   5,
+   3,
+   5,
+   4,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "date",
+   "turistao",
+   "hype"
+  ],
+  "musica": "MPB e música brasileira ao vivo",
+  "dica": "Os shows esgotam: garanta ingresso antes.",
+  "tipo": "show"
+ },
+ {
+  "id": "v45b9c299-4bc3-48d9-9390-ced5da593215",
+  "nome": "Madeleine",
+  "desc": "Bar da Vila Madalena com jazz ao vivo toda noite e pizza de forno a lenha.",
+  "notas": [
+   4,
+   3,
+   5,
+   4,
+   3
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "date",
+   "comer_bem"
+  ],
+  "musica": "Jazz ao vivo",
+  "dica": "Peça mesa no salão do palco."
+ },
+ {
+  "id": "vb68246a3-4636-49bd-9d84-2dba2f923315",
+  "nome": "Baretto",
+  "desc": "Bar do Hotel Fasano, elegante e silencioso, com música ao vivo de primeira.",
+  "notas": [
+   5,
+   2,
+   5,
+   5,
+   4
+  ],
+  "tags": [
+   "date",
+   "musica_ao_vivo",
+   "classico",
+   "drinks"
+  ],
+  "musica": "Jazz e bossa ao vivo",
+  "dica": "O traje é mais arrumado: vá bem vestido."
+ },
+ {
+  "id": "v20865ec6-358c-4a31-8a8a-b9420e36730a",
+  "nome": "Tokyo 東 京",
+  "desc": "Prédio inteiro no Centro com karaokê, pista, restaurante e rooftop. Cada andar é um rolê.",
+  "notas": [
+   5,
+   5,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "dancar",
+   "vista",
+   "hype",
+   "grupo"
+  ],
+  "musica": "DJs, pop e eletrônico",
+  "dica": "Suba até o rooftop e depois desça para o karaokê.",
+  "instagram": "https://www.instagram.com/tokyo.sp/",
+  "tipo": "balada"
+ },
+ {
+  "id": "v4f2267ea-2a87-4e9d-9702-0ac3cb92ea2b",
+  "nome": "D-Edge",
+  "desc": "Clube de música eletrônica mais conhecido do país, na Barra Funda, com paredes de LED e terraço.",
+  "notas": [
+   5,
+   5,
+   2,
+   4,
+   1
+  ],
+  "tags": [
+   "dancar",
+   "madrugada",
+   "hype",
+   "agitado"
+  ],
+  "musica": "Techno e house",
+  "dica": "Compre ingresso antecipado e chegue depois da 1h.",
+  "instagram": "https://www.instagram.com/dedgesp/"
+ },
+ {
+  "id": "w424630894",
+  "nome": "Cine Joia",
+  "desc": "Antigo cinema da Liberdade transformado em casa de shows e festas, com piso inclinado e ótimo som.",
+  "notas": [
+   4,
+   5,
+   2,
+   3,
+   1
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "agitado"
+  ],
+  "musica": "Shows e festas variadas",
+  "dica": "Só abre em dia de evento: confira a agenda."
+ },
+ {
+  "id": "n2981644654",
+  "nome": "Audio Club SP",
+  "desc": "Casa de shows grande na Água Branca, que recebe artistas nacionais e internacionais.",
+  "notas": [
+   3,
+   5,
+   2,
+   4,
+   1
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Shows variados",
+  "dica": "Só abre em dia de show."
+ },
+ {
+  "id": "v8416b00a-6505-4b0f-86e6-585cf00e94ae",
+  "nome": "Villa Country",
+  "desc": "Maior casa sertaneja da cidade, com vários ambientes, pista e shows.",
+  "notas": [
+   3,
+   5,
+   3,
+   4,
+   1
+  ],
+  "tags": [
+   "dancar",
+   "musica_ao_vivo",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Sertanejo ao vivo",
+  "dica": "Vá de bota se tiver: o clima é de rodeio."
+ },
+ {
+  "id": "n2390828972",
+  "nome": "Blitz Haus",
+  "desc": "Casa na Augusta com vários andares, bar, pista, fliperama e jogos.",
+  "notas": [
+   4,
+   5,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "dancar",
+   "grupo",
+   "lgbt"
+  ],
+  "musica": "Pop, indie e rock",
+  "dica": "Boa para aniversário em grupo.",
+  "instagram": "https://www.instagram.com/blitzhaus/"
+ },
+ {
+  "id": "v4dada995-6546-4d17-9b27-10ad6fa85789",
+  "nome": "Lions Nightclub",
+  "desc": "Clube no Centro com decoração de leões, terraço e festas concorridas.",
+  "notas": [
+   4,
+   5,
+   3,
+   4,
+   1
+  ],
+  "tags": [
+   "dancar",
+   "madrugada",
+   "agitado",
+   "lgbt"
+  ],
+  "musica": "House, pop e disco",
+  "dica": "O terraço é o melhor lugar para respirar entre uma pista e outra."
+ },
+ {
+  "id": "vada5abb0-d149-4eaa-8361-86fdef24bc29",
+  "nome": "Club Jerome",
+  "desc": "Bar e pista pequena perto da Augusta, intimista e com boa curadoria de DJs.",
+  "notas": [
+   4,
+   4,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "dancar",
+   "agitado",
+   "madrugada"
+  ],
+  "musica": "Disco, house e brasilidades",
+  "dica": "Chega a lotar: vá cedo para garantir entrada.",
+  "tipo": "balada"
+ },
+ {
+  "id": "v52424b88-cc8b-4bbd-a880-7668dd5433c4",
+  "nome": "ZIG Duplex",
+  "desc": "Clube no Centro dedicado à cena eletrônica independente e LGBTQIA+.",
+  "notas": [
+   4,
+   5,
+   2,
+   3,
+   1
+  ],
+  "tags": [
+   "dancar",
+   "lgbt",
+   "madrugada",
+   "agitado"
+  ],
+  "musica": "Techno e house",
+  "dica": "As festas variam muito: escolha pela programação."
+ },
+ {
+  "id": "w1171316461",
+  "nome": "Mundo Pensante",
+  "desc": "Casa no Bixiga com shows, festas e programação cultural diversa.",
+  "notas": [
+   4,
+   5,
+   2,
+   2,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "agitado",
+   "raiz"
+  ],
+  "musica": "Brasilidades, reggae e forró",
+  "dica": "Confira a agenda: cada noite tem um estilo.",
+  "instagram": "https://www.instagram.com/mundopensante/"
+ },
+ {
+  "id": "n5082535321",
+  "nome": "Fatiado Discos",
+  "desc": "Loja de vinil no Sumaré que vira bar, com DJs tocando disco na calçada.",
+  "notas": [
+   5,
+   4,
+   3,
+   2,
+   3
+  ],
+  "tags": [
+   "hype",
+   "cerveja",
+   "grupo",
+   "tarde"
+  ],
+  "musica": "DJs de vinil",
+  "dica": "Sábado à tarde é o melhor dia."
+ },
+ {
+  "id": "v7d98d1fb-e253-450e-80eb-4ca94119cf17",
+  "nome": "Caracol",
+  "desc": "Bar com som de alta fidelidade na Barra Funda, onde a música é a atração principal.",
+  "notas": [
+   5,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "dancar"
+  ],
+  "musica": "DJs e vinil",
+  "dica": "Boa pedida para quem quer ouvir som bom sem ir à balada.",
+  "instagram": "https://www.instagram.com/caracolbar/"
+ },
+ {
+  "id": "v6febf00a-6b14-47f7-93ff-3e83b6860827",
+  "nome": "Dōmo Bar",
+  "desc": "Listening bar de inspiração japonesa em Santa Cecília, com vinil e drinks.",
+  "notas": [
+   5,
+   3,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "date"
+  ],
+  "musica": "Vinil: jazz, soul e city pop",
+  "dica": "Vá cedo para sentar perto do som.",
+  "instagram": "https://www.instagram.com/domobarsp/"
+ },
+ {
+  "id": "v7f1fe53e-e4fe-41c4-beec-bc41cd5ff84e",
+  "nome": "Matiz",
+  "desc": "Bar com DJs e pista pequena no Centro, de clima descolado.",
+  "notas": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "dancar"
+  ],
+  "musica": "DJs variados",
+  "dica": "Bom para emendar depois de um jantar no Centro.",
+  "instagram": "https://www.instagram.com/matizbarsp/"
+ },
+ {
+  "id": "v2ac84472-5b9b-4e88-9960-37cf95f4909b",
+  "nome": "Conselheiro Listening Bar",
+  "desc": "Listening bar no Centro, com equipamento de som dedicado e discos na parede.",
+  "notas": [
+   4,
+   3,
+   4,
+   3,
+   3
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "date"
+  ],
+  "musica": "Vinil",
+  "dica": "Sente perto do balcão para acompanhar a seleção."
+ },
+ {
+  "id": "n4985185141",
+  "nome": "Formosa Hi-Fi",
+  "desc": "Listening bar com sistema de som hi-fi e seleção em vinil.",
+  "notas": [
+   5,
+   3,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "date"
+  ],
+  "musica": "Vinil e hi-fi",
+  "dica": "É pequeno: vale reservar.",
+  "instagram": "https://www.instagram.com/formosahifi/"
+ },
+ {
+  "id": "n1973286167",
+  "nome": "Cervejaria Nacional",
+  "desc": "Brewpub de três andares em Pinheiros, com a fábrica à vista e chopes da casa.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "comer_bem"
+  ],
+  "musica": "Rock",
+  "dica": "Peça a régua de degustação.",
+  "instagram": "https://www.instagram.com/cervejarianacional/",
+  "horario": "Mo-Fr 17:00-24:00; Sa 12:00-01:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "n4528907393",
+  "nome": "EAP Empório Alto dos Pinheiros",
+  "desc": "O EAP é referência em cerveja artesanal, com dezenas de torneiras e centenas de garrafas.",
+  "notas": [
+   4,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "tranquilo",
+   "tarde"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Peça indicação: a equipe entende do assunto."
+ },
+ {
+  "id": "w1125862168",
+  "nome": "Cervejaria Dogma",
+  "desc": "Taproom da cervejaria Dogma em Santa Cecília, com as cervejas mais frescas da marca.",
+  "notas": [
+   4,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "tarde"
+  ],
+  "musica": "Rock",
+  "dica": "Para quem gosta de IPA."
+ },
+ {
+  "id": "n10055045999",
+  "nome": "Trilha Cervejaria",
+  "desc": "Bar da cervejaria Trilha, com produção própria e torneiras rotativas.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "tarde"
+  ],
+  "musica": "Rock e indie",
+  "dica": "Experimente as sazonais.",
+  "instagram": "https://www.instagram.com/trilhacervejaria/"
+ },
+ {
+  "id": "n4562144589",
+  "nome": "Bar Ambar",
+  "desc": "Bar de cerveja artesanal em Pinheiros, com torneiras bem escolhidas e clima de bairro.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "tranquilo"
+  ],
+  "musica": "Rock",
+  "dica": "Bom para um chope depois do trabalho."
+ },
+ {
+  "id": "v7fe8477f-aaaa-496d-bafc-e063ca3fca8b",
+  "nome": "Goose Island Brewhouse",
+  "desc": "Brewhouse da cervejaria de Chicago no Largo da Batata, com terraço e produção local.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "vista",
+   "tarde"
+  ],
+  "musica": "Rock e pop",
+  "dica": "O terraço é disputado em fim de tarde."
+ },
+ {
+  "id": "v3cca0ebc-cbea-457a-ba97-57ca1cedc83c",
+  "nome": "Bardega",
+  "desc": "Wine bar no Itaim com dezenas de vinhos em taça servidos por máquinas.",
+  "notas": [
+   4,
+   3,
+   5,
+   4,
+   4
+  ],
+  "tags": [
+   "date",
+   "vinho",
+   "tranquilo"
+  ],
+  "musica": "Ambiente",
+  "dica": "Carregue o cartão e prove doses pequenas de vários rótulos.",
+  "instagram": "https://www.instagram.com/bardega_winebar/",
+  "horario": "Tu-Sa 18:30-01:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "vc3b92f0a-2681-4796-99bf-6a11b35289d8",
+  "nome": "Beverino",
+  "desc": "Bar de vinhos naturais em Santa Cecília, pequeno e despretensioso.",
+  "notas": [
+   5,
+   3,
+   4,
+   3,
+   4
+  ],
+  "tags": [
+   "date",
+   "vinho",
+   "hype"
+  ],
+  "musica": "Ambiente",
+  "dica": "A carta muda sempre: peça sugestão.",
+  "instagram": "https://www.instagram.com/beverino.vinhos/"
+ },
+ {
+  "id": "n4756120622",
+  "nome": "Izakaya Issa",
+  "desc": "Izakaya tradicional da Liberdade, com balcão, saquê e petiscos japoneses.",
+  "notas": [
+   4,
+   3,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "comer_bem",
+   "raiz",
+   "date"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Sente no balcão e peça o takoyaki.",
+  "instagram": "https://www.instagram.com/izakayaissa/",
+  "tipo": "bar"
+ },
+ {
+  "id": "n12840806701",
+  "nome": "Bar Kintaro",
+  "desc": "Boteco japonês minúsculo da Liberdade, comandado por uma família de lutadores de sumô.",
+  "notas": [
+   5,
+   3,
+   2,
+   2,
+   4
+  ],
+  "tags": [
+   "raiz",
+   "cerveja",
+   "comer_bem",
+   "classico"
+  ],
+  "musica": "Sem música",
+  "dica": "Leve dinheiro e paciência: são poucos lugares."
+ },
+ {
+  "id": "vd77f7850-bfc0-413f-b886-8ad7653aef3f",
+  "nome": "Karaokê Chopperia Liberdade",
+  "desc": "Karaokê clássico da Liberdade, com salão grande, chope e palco aberto.",
+  "notas": [
+   4,
+   5,
+   2,
+   3,
+   1
+  ],
+  "tags": [
+   "agitado",
+   "grupo",
+   "dancar",
+   "madrugada"
+  ],
+  "musica": "Karaokê",
+  "dica": "Vá em grupo e chegue cedo para pegar mesa."
+ },
+ {
+  "id": "vf5a28a07-bacf-4626-aa16-c645d72ee0a2",
+  "nome": "Templo - Bar de Fe",
+  "desc": "Bar com palco na Mooca, de shows e noites temáticas.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Rock e pop ao vivo",
+  "dica": "Confira a programação da semana."
+ },
+ {
+  "id": "w423736188",
+  "nome": "The Blue Pub",
+  "desc": "Pub de estilo britânico perto da Paulista, com música ao vivo e muitos rótulos de cerveja.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "cerveja",
+   "grupo"
+  ],
+  "musica": "Rock ao vivo",
+  "dica": "Boa opção para depois do trabalho."
+ },
+ {
+  "id": "n5266750521",
+  "nome": "O'Malley's",
+  "desc": "Pub irlandês dos Jardins, ponto de encontro de estrangeiros, com bandas e jogos na TV.",
+  "notas": [
+   3,
+   5,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "cerveja",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Rock ao vivo",
+  "dica": "Tem banda quase toda noite.",
+  "instagram": "https://www.instagram.com/omalleysbar/"
+ },
+ {
+  "id": "v62e2739a-1133-4c83-8c44-f86add3e092a",
+  "nome": "All Black",
+  "desc": "Pub irlandês nos Jardins, com Guinness, palco e clima de festa.",
+  "notas": [
+   3,
+   4,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "cerveja",
+   "agitado"
+  ],
+  "musica": "Rock e pop ao vivo",
+  "dica": "As noites de banda enchem cedo."
+ },
+ {
+  "id": "vd529ef9e-3385-485c-a8a7-dc8263095274",
+  "nome": "The Queen's Head",
+  "desc": "Pub de estilo inglês em Pinheiros, com chope e petiscos.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo"
+  ],
+  "musica": "Rock",
+  "dica": "Bom para ver jogo."
+ },
+ {
+  "id": "v68f8d592-f859-4b15-8378-7cfd5f867420",
+  "nome": "Finnegan's Pub",
+  "desc": "Um dos pubs mais antigos de Pinheiros, com sinuca, dardos e clima de bar de amigos.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "classico",
+   "madrugada"
+  ],
+  "musica": "Rock",
+  "dica": "Fica aberto até tarde na sexta e no sábado.",
+  "instagram": "https://www.instagram.com/finnegansoficial/",
+  "horario": "Su,Mo 16:00-23:30; Tu,We 16:00-24:00; Th 16:00-01:00; Fr,Sa 16:00-03:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "w621005163",
+  "nome": "Mocotó",
+  "desc": "O restaurante do chef Rodrigo Oliveira na Vila Medeiros virou destino por causa da cozinha sertaneja e das cachaças.",
+  "notas": [
+   5,
+   3,
+   3,
+   3,
+   4
+  ],
+  "tags": [
+   "comer_bem",
+   "raiz",
+   "turistao",
+   "tarde"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Peça o dadinho de tapioca e encare a fila no fim de semana."
+ },
+ {
+  "id": "w1271254778",
+  "nome": "A Casa do Porco Bar",
+  "desc": "Um dos restaurantes mais premiados do mundo, no Centro, todo dedicado ao porco.",
+  "notas": [
+   5,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "comer_bem",
+   "turistao",
+   "hype",
+   "date"
+  ],
+  "musica": "Sem música alta",
+  "dica": "A fila é longa: vá fora do horário de pico."
+ },
+ {
+  "id": "n4490913406",
+  "nome": "Drosophyla",
+  "desc": "Bar em um casarão antigo no Centro, cheio de salas, objetos e um jardim nos fundos.",
+  "notas": [
+   5,
+   3,
+   5,
+   4,
+   4
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "hype"
+  ],
+  "musica": "Jazz e trilhas",
+  "dica": "Explore os ambientes antes de escolher onde sentar.",
+  "instagram": "https://www.instagram.com/drosophylabar/",
+  "tipo": "bar"
+ },
+ {
+  "id": "n4305213694",
+  "nome": "Paribar",
+  "desc": "Bar histórico na praça Dom José Gaspar, com mesas ao ar livre atrás da Biblioteca Mário de Andrade.",
+  "notas": [
+   4,
+   3,
+   4,
+   3,
+   4
+  ],
+  "tags": [
+   "classico",
+   "tarde",
+   "date",
+   "grupo"
+  ],
+  "musica": "DJs em alguns dias",
+  "dica": "As mesas da praça são o melhor do lugar.",
+  "tipo": "bar"
+ },
+ {
+  "id": "n4513977189",
+  "nome": "Pe de Manga",
+  "desc": "Bar com um jardim enorme sob mangueiras na Vila Madalena.",
+  "notas": [
+   3,
+   4,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "grupo",
+   "tarde",
+   "date"
+  ],
+  "musica": "MPB e pop",
+  "dica": "Vá de dia para aproveitar o jardim.",
+  "tipo": "bar"
+ },
+ {
+  "id": "v1737577b-5cc9-4f3f-a484-69a36497e109",
+  "nome": "Posto 6",
+  "desc": "Bar de esquina na Vila Madalena, de clima carioca e mesas na calçada.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "agitado",
+   "tarde"
+  ],
+  "musica": "Samba e pop",
+  "dica": "Bom para ver o movimento da Vila."
+ },
+ {
+  "id": "n6681941782",
+  "nome": "Salve Jorge",
+  "desc": "Bar animado com decoração de santos e música brasileira.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "grupo",
+   "cerveja",
+   "agitado"
+  ],
+  "musica": "Samba e MPB",
+  "dica": "Dá para ir em turma grande."
+ },
+ {
+  "id": "n2827623088",
+  "nome": "Genésio",
+  "desc": "Boteco da Vila Madalena com chope gelado e porções generosas.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "comer_bem"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Peça a pizza de massa fina.",
+  "tipo": "bar"
+ },
+ {
+  "id": "n4400464789",
+  "nome": "Quitandinha",
+  "desc": "Bar grande e movimentado na Vila Madalena, aberto para a rua.",
+  "notas": [
+   3,
+   5,
+   2,
+   3,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "grupo",
+   "cerveja"
+  ],
+  "musica": "Pop e sertanejo",
+  "dica": "Lota depois dos jogos e nos fins de semana."
+ },
+ {
+  "id": "v58392790-a181-4ae8-b880-9bedab89569b",
+  "nome": "Apothek Cocktails & Co.",
+  "desc": "Bar de coquetéis com clima de antiga farmácia e carta autoral.",
+  "notas": [
+   4,
+   3,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "date"
+  ],
+  "musica": "Jazz",
+  "dica": "Peça um drink fora da carta ao bartender.",
+  "sem_site": true
+ },
+ {
+  "id": "v6d72d6dd-339d-42fa-b9f7-c04615ddd59d",
+  "nome": "Trinca Bar & Vermuteria",
+  "desc": "Bar e vermuteria em Pinheiros, especializado em vermutes e drinks leves.",
+  "notas": [
+   4,
+   3,
+   4,
+   3,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "date",
+   "tarde"
+  ],
+  "musica": "Brasilidades",
+  "dica": "Comece pelo vermute da casa com tônica.",
+  "instagram": "https://www.instagram.com/trincabar/"
+ },
+ {
+  "id": "v9e9512b8-e585-4a01-8dfe-63e7c1fb9347",
+  "nome": "Benzina Bar",
+  "desc": "Bar descolado na Vila Madalena, com área aberta, drinks e pista.",
+  "notas": [
+   4,
+   5,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "agitado",
+   "dancar",
+   "drinks",
+   "grupo"
+  ],
+  "musica": "Pop, funk e eletrônico",
+  "dica": "Chegue cedo: a fila cresce depois das 22h."
+ },
+ {
+  "id": "vd3ad145e-4136-4e11-9408-4801facf8bce",
+  "nome": "Casa 92",
+  "desc": "Balada em um casarão em Pinheiros, com jardim, lareira e pistas em ambientes diferentes.",
+  "notas": [
+   4,
+   5,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "dancar",
+   "agitado",
+   "grupo",
+   "madrugada"
+  ],
+  "musica": "Pop, funk e eletrônico",
+  "dica": "O jardim é o melhor ambiente para conversar.",
+  "sem_site": true
+ },
+ {
+  "id": "v42b0c64f-c864-4faf-947b-ccc55c817718",
+  "nome": "Selva",
+  "desc": "Clube na Augusta de decoração tropical e festas concorridas.",
+  "notas": [
+   4,
+   5,
+   3,
+   4,
+   1
+  ],
+  "tags": [
+   "dancar",
+   "agitado",
+   "madrugada",
+   "hype"
+  ],
+  "musica": "Pop, funk e house",
+  "dica": "Nome na lista ajuda a entrar mais rápido.",
+  "instagram": "https://www.instagram.com/selva.011/"
+ },
+ {
+  "id": "n4919837924",
+  "nome": "Al Janiah",
+  "desc": "Bar e centro cultural palestino no Bixiga, com comida árabe, shows e debates.",
+  "notas": [
+   5,
+   4,
+   2,
+   2,
+   3
+  ],
+  "tags": [
+   "raiz",
+   "comer_bem",
+   "musica_ao_vivo",
+   "grupo"
+  ],
+  "musica": "Música árabe e brasileira ao vivo",
+  "dica": "Peça a esfiha e veja a programação.",
+  "horario": "Su 18:30-24:00; Tu-Th 18:30-00:30; Fr,Sa 18:30-02:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "vc7811400-2a8b-4926-8048-6654e39008bc",
+  "nome": "Bona",
+  "desc": "Casa de música em Pinheiros com jantar e shows intimistas.",
+  "notas": [
+   4,
+   3,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "date",
+   "comer_bem"
+  ],
+  "musica": "MPB e jazz ao vivo",
+  "dica": "Veja a agenda e reserve mesa.",
+  "tipo": "show"
+ },
+ {
+  "id": "v0672fb0b-d2e5-4a5d-81af-32690b2dfe42",
+  "nome": "Casa Natura Musical",
+  "desc": "Casa de shows em Pinheiros, com programação forte de música brasileira.",
+  "notas": [
+   4,
+   4,
+   3,
+   4,
+   1
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "grupo"
+  ],
+  "musica": "MPB e música brasileira ao vivo",
+  "dica": "Só abre em dia de show."
+ },
+ {
+  "id": "v2b5d3a52-65c3-4d66-a82f-2ed99a2c1145",
+  "nome": "Estudio Bixiga",
+  "desc": "Casa de festas e shows no Bixiga, com programação alternativa.",
+  "notas": [
+   4,
+   5,
+   2,
+   2,
+   2
+  ],
+  "tags": [
+   "dancar",
+   "agitado",
+   "musica_ao_vivo"
+  ],
+  "musica": "Brasilidades e indie",
+  "dica": "Confira a festa da noite antes de ir."
+ },
+ {
+  "id": "ve9b9b44a-d1c8-4bc6-9431-a269fce39d9c",
+  "nome": "Rego",
+  "desc": "Bar no Centro de clima informal, com drinks e gente na calçada.",
+  "notas": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "drinks",
+   "grupo",
+   "agitado"
+  ],
+  "musica": "Brasilidades",
+  "dica": "Bom ponto de partida para a noite no Centro."
+ },
+ {
+  "id": "n6620934167",
+  "nome": "Seu Domingos",
+  "desc": "Boteco tradicional da Vila Madalena, com chope e comida de bar.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "raiz",
+   "cerveja",
+   "grupo"
+  ],
+  "musica": "Sem música alta",
+  "dica": "Boa pedida para um almoço de sábado que vira tarde.",
+  "tipo": "bar"
+ },
+ {
+  "id": "n11841705127",
+  "nome": "pasquim",
+  "desc": "Bar da Vila Madalena com clima de boteco carioca.",
+  "notas": [
+   3,
+   4,
+   2,
+   3,
+   3
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "agitado"
+  ],
+  "musica": "Samba e MPB",
+  "dica": "Fica animado no fim de semana."
+ },
+ {
+  "id": "w1101494391",
+  "nome": "Bar do Juarez",
+  "desc": "Bar conhecido pela picanha no réchaud e pelo chope, com clima de happy hour.",
+  "notas": [
+   3,
+   3,
+   2,
+   4,
+   4
+  ],
+  "tags": [
+   "comer_bem",
+   "grupo",
+   "cerveja",
+   "classico"
+  ],
+  "musica": "Sem música alta",
+  "dica": "A picanha na chapa é para dividir.",
+  "instagram": "https://www.instagram.com/bardojuarez/",
+  "horario": "Mo-Su 12:00-01:00",
+  "horario_fonte": "site oficial, 21/12/2026"
+ },
+ {
+  "id": "vf99da779-17dc-41ad-b7bd-373c551a93c7",
+  "nome": "Must Bar",
+  "desc": "Bar do hotel Tivoli Mofarrej, elegante e tranquilo, de coquetéis clássicos.",
+  "notas": [
+   4,
+   2,
+   5,
+   5,
+   5
+  ],
+  "tags": [
+   "date",
+   "drinks",
+   "tranquilo"
+  ],
+  "musica": "Piano e jazz",
+  "dica": "Bom para um drink antes de subir ao Seen."
+ },
+ {
+  "id": "vc0731226-7dc0-4399-806d-d4877d6f5b21",
+  "nome": "Negroni",
+  "desc": "Bar e pizzaria em Pinheiros dedicado ao negroni e suas variações.",
+  "notas": [
+   4,
+   4,
+   4,
+   4,
+   3
+  ],
+  "tags": [
+   "drinks",
+   "date",
+   "comer_bem",
+   "grupo"
+  ],
+  "musica": "DJ",
+  "dica": "Prove uma variação da casa antes do clássico."
+ },
+ {
+  "id": "n6736650585",
+  "nome": "Bar Charles Edward",
+  "desc": "Bar do Itaim com banda ao vivo e pista, tradicional na noite da região.",
+  "notas": [
+   3,
+   5,
+   3,
+   4,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "dancar",
+   "agitado",
+   "grupo"
+  ],
+  "musica": "Pop e rock ao vivo",
+  "dica": "A banda começa mais tarde: jante antes."
+ },
+ {
+  "id": "v75946684-a1b7-466e-ab87-5c1c7dc6cf18",
+  "nome": "Bar do Urso - Pinheiros",
+  "desc": "Bar da cervejaria Colorado em Pinheiros, com chopes da marca.",
+  "notas": [
+   3,
+   3,
+   2,
+   3,
+   4
+  ],
+  "tags": [
+   "cerveja",
+   "grupo",
+   "tarde"
+  ],
+  "musica": "Rock",
+  "dica": "Peça a régua para provar vários."
+ },
+ {
+  "id": "w1464963608",
+  "nome": "Pitico",
+  "desc": "Bar ao ar livre em Pinheiros, instalado em contêineres, com clima de praça.",
+  "notas": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "grupo",
+   "tarde",
+   "cerveja",
+   "drinks"
+  ],
+  "musica": "DJs",
+  "dica": "Melhor em dia de sol."
+ }
+]
