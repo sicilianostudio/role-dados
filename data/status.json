@@ -1,9 +1,7 @@
 {
-  "started": "2026-12-21T15:08:15.124506+00:00",
-  "osm_error": "Não deu para baixar do Overpass: HTTP Error 504: Gateway Timeout",
-  "osm_kept_from_previous": 4826,
-  "osm": 4826,
-  "osm_v2": 4826,
+  "started": "2026-12-22T01:59:45.456875+00:00",
+  "osm": 4829,
+  "osm_v2": 4829,
   "overture_release": "2026-12-16.0",
   "overture_candidates": 205039,
   "overture_kept": 56431,
@@ -197,13 +195,13 @@
     "restaurante:armenian_restaurant": 15,
     "restaurante:fish_and_chips_restaurant": 14
   },
-  "merged_osm_overture": 3289,
+  "merged_osm_overture": 3291,
   "overture_internal_duplicates": 1370,
   "v2": {
-    "count": 56598,
+    "count": 56599,
     "byKind": {
       "bar": 8863,
-      "restaurante": 29362,
+      "restaurante": 29363,
       "cafe": 3322,
       "balada": 511,
       "teatro_cinema": 550,
@@ -218,9 +216,9 @@
       "show": 1281
     },
     "bySource": {
-      "o": 1872,
-      "ov": 2954,
-      "v": 51772
+      "o": 1873,
+      "ov": 2956,
+      "v": 51770
     },
     "chains": 6513,
     "chainsByKind": {
@@ -245,7 +243,7 @@
     "withPhone": 44637,
     "rooftops": 97
   },
-  "app_size_mb": 14.46,
+  "app_size_mb": 14.48,
   "app_vibes": {
     "boteco": 1753,
     "aovivo": 1288,
@@ -268,6 +266,8 @@
     "pet": 5,
     "listening": 5
   },
+  "app_picks": 99,
+  "app_picks_missing": [],
   "v2_fields": {
     "ovt:category": 54726,
     "ovt:sources": 54726,
@@ -277,16 +277,16 @@
     "phone": 44619,
     "website": 20398,
     "brand": 5515,
-    "amenity": 3751,
-    "addr:street": 3293,
-    "addr:housenumber": 3075,
+    "amenity": 3754,
+    "addr:street": 3295,
+    "addr:housenumber": 3076,
     "contact:instagram": 1561,
     "cuisine": 1526,
-    "addr:suburb": 1089,
+    "addr:suburb": 1090,
     "shop": 1008,
     "opening_hours": 830,
+    "check_date": 318,
     "outdoor_seating": 316,
-    "check_date": 311,
     "brand:wikidata": 302,
     "wheelchair": 295,
     "takeaway": 235,
@@ -334,20 +334,20 @@
   },
   "v2_size_mb": 20.59,
   "version": 1,
-  "updated": "2026-12-21T15:11:55+00:00",
+  "updated": "2026-12-22T02:03:34+00:00",
   "license": "© colaboradores do OpenStreetMap (ODbL); CNPJ: Receita Federal; endereços: IBGE CNEFE 2022",
-  "count": 2950,
+  "count": 2953,
   "withHours": 489,
   "withGoogleID": 0,
   "byAmenity": {
-    "restaurant": 2194,
-    "nightclub": 65,
+    "restaurant": 2196,
+    "nightclub": 66,
     "bar": 389,
     "pub": 300,
     "biergarten": 2
   },
   "bySource": {
-    "osm": 2950
+    "osm": 2953
   },
-  "finished": "2026-12-21T15:11:55.610111+00:00"
+  "finished": "2026-12-22T02:03:34.875247+00:00"
 }
