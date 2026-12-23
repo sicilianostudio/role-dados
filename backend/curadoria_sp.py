@@ -24,6 +24,9 @@ MAYBE_CLOSED = {"all black", "the queen's head", "benzina bar", "casa 92", "apot
 _hand = os.path.join(HERE, "curadoria_emoji.json")     # emoji escolhido à mão, por nome
 EMOJI_HAND = json.load(open(_hand, encoding="utf-8")) if os.path.exists(_hand) else {}
 
+_fichas = os.path.join(HERE, "curadoria_fichas.json")   # ficha pesquisada lugar a lugar, por nome, com fonte
+FICHAS = json.load(open(_fichas, encoding="utf-8")) if os.path.exists(_fichas) else {}
+
 HOURS_SOURCE = "Curadoria do Bóra, conferido à mão"
 
 
@@ -477,6 +480,22 @@ def merge(recs):
                     r[k] = base[k]
         else:
             r["sc"], r["tg"], r["sa"] = sc, tags, 1
+
+        fic = FICHAS.get(row["Nome"])
+        if fic:
+            info["cur_fichas"] = info.get("cur_fichas", 0) + 1
+            if fic.get("notas"):
+                r["sc"] = fic["notas"]
+                r.pop("sa", None)
+            if fic.get("tags"):
+                r["tg"] = fic["tags"]
+            for k, src in (("mu", "musica"), ("tp", "dica")):
+                if fic.get(src):
+                    r[k] = fic[src]
+            if fic.get("instagram"):
+                r["ig"] = "https://www.instagram.com/%s/" % fic["instagram"].strip("@/ ")
+            if fic.get("ficha"):
+                r["fx"] = dict(r.get("fx") or {}, **{k: v for k, v in fic["ficha"].items() if v})
 
         # emoji: o feito à mão fica; senão o mais alinhado que nenhum vizinho (até 250 m) esteja usando
         near = [e for dy in (-1, 0, 1) for dx in (-1, 0, 1) for (pla, plo, e) in used.get((cy + dy, cx + dx), [])

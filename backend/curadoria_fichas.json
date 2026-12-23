@@ -1,0 +1,240 @@
+{
+ "Cortina": {
+  "notas": [
+   5,
+   4,
+   3,
+   3,
+   2
+  ],
+  "tags": [
+   "hype",
+   "drinks",
+   "dancar",
+   "comer_bem"
+  ],
+  "musica": "Festas e DJs no subsolo, conforme a programação",
+  "dica": "Jante no térreo e desça para a pista depois: o subsolo só abre quando tem festa.",
+  "instagram": "cineclubecortina",
+  "ficha": {
+   "pedir": [
+    "Arepas e cumbucas do chef Checho Gonzales",
+    "Drinks autorais de Grecia Vascal"
+   ],
+   "quando": "De quarta a domingo à noite; para a pista, veja a festa do dia.",
+   "ambiente": "Antigo estacionamento na República que virou cineclube e hoje se apresenta como bar-de-ver, com videoarte num telão de 22 metros.",
+   "desde": "2022"
+  },
+  "fonte": "Catraca Livre, São Paulo Secreto e Visite São Paulo, 23/12/2026"
+ },
+ "Santana Bar": {
+  "notas": [
+   4,
+   2,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "date",
+   "tranquilo"
+  ],
+  "dica": "Sente no balcão e peça indicação: a carta de clássicos é enorme.",
+  "ficha": {
+   "pedir": [
+    "Clássicos da carta, organizados por data",
+    "Autorais do Gabriel Santana"
+   ],
+   "ambiente": "Sobrado em Pinheiros, intimista e sem cerimônia, com petiscos para acompanhar."
+  },
+  "fonte": "The World's 50 Best Discovery e BaresSP, 23/12/2026"
+ },
+ "The Punch Bar": {
+  "notas": [
+   5,
+   1,
+   5,
+   4,
+   5
+  ],
+  "tags": [
+   "drinks",
+   "date",
+   "tranquilo"
+  ],
+  "dica": "Reserve antes e toque a campainha: a porta fica fechada mesmo com o bar aberto.",
+  "ficha": {
+   "pedir": [
+    "Drink sob medida: conte do que gosta e o Ricardo Miyazaki cria na hora",
+    "Clássicos da coquetelaria"
+   ],
+   "fila": "Só atende com reserva.",
+   "ambiente": "Bar à moda dos balcões de Tóquio: 11 lugares no balcão de madeira e uma única mesa para quatro."
+  },
+  "fonte": "Brazil Journal e BaresSP, 23/12/2026"
+ },
+ "Willi Willie Bar e Arquería": {
+  "notas": [
+   4,
+   4,
+   2,
+   3,
+   2
+  ],
+  "tags": [
+   "musica_ao_vivo",
+   "grupo",
+   "agitado",
+   "cerveja",
+   "madrugada"
+  ],
+  "musica": "Rock ao vivo",
+  "dica": "Atire umas flechas antes de a banda começar.",
+  "ficha": {
+   "pedir": [
+    "Cervejas nacionais e importadas",
+    "Petiscos e porções"
+   ],
+   "ambiente": "Bar de rock com estande de tiro com arco; nasceu no Itaim como a primeira arqueria do Brasil e está em Moema desde 2000.",
+   "desde": "1978"
+  },
+  "fonte": "BaresSP e Guia da Semana, 23/12/2026"
+ },
+ "Fantasmagória Bar": {
+  "notas": [
+   4,
+   3,
+   3,
+   3,
+   3
+  ],
+  "tags": [
+   "drinks",
+   "grupo",
+   "comer_bem"
+  ],
+  "dica": "Dá para reservar pelo site; tem unidade em Pinheiros e no Tatuapé.",
+  "instagram": "fantasmagoriabar",
+  "ficha": {
+   "pedir": [
+    "Coquetéis temáticos",
+    "Comida de forno a lenha"
+   ],
+   "ambiente": "Bar temático em homenagem ao cinema e à literatura de terror."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Koya88": {
+  "notas": [
+   4,
+   2,
+   4,
+   4,
+   4
+  ],
+  "tags": [
+   "drinks",
+   "comer_bem",
+   "date"
+  ],
+  "dica": "O omakase precisa de reserva pelo site.",
+  "instagram": "koya88",
+  "ficha": {
+   "fila": "Omakase só com reserva.",
+   "ambiente": "Galpão na Vila Buarque com toques orientais e clima descontraído."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Bar dos Arcos": {
+  "musica": "Jazz e música clássica ao vivo",
+  "instagram": "bardosarcos",
+  "ficha": {
+   "ambiente": "Subsolo do Theatro Municipal, entre pilares, arcos de pedra e tijolos à mostra, com sofás, mesas coletivas e dois bares.",
+   "desde": "2019"
+  },
+  "fonte": "BaresSP, 23/12/2026"
+ },
+ "Picco": {
+  "musica": "Ao vivo todos os dias, do jazz à música brasileira",
+  "instagram": "o.picco",
+  "ficha": {
+   "pedir": [
+    "La Maga in Manhattan",
+    "Breakfast Old Fashioned",
+    "Pizza napolitana",
+    "Ostras"
+   ],
+   "ambiente": "Salão pequeno que continua num quintal coberto de grafites de artistas da cidade."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Pirajá": {
+  "instagram": "barpiraja",
+  "ficha": {
+   "pedir": [
+    "Chope",
+    "Caipirinha"
+   ],
+   "fila": "Aceita reserva, mas as mesas são limitadas; sem reserva, é por ordem de chegada.",
+   "ambiente": "Botequim carioca na Faria Lima, com rodas de samba em datas especiais.",
+   "desde": "1998"
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Bar da Dona Onça": {
+  "instagram": "bardadonaonca",
+  "ficha": {
+   "pedir": [
+    "Galinhada",
+    "Rabada de boi",
+    "Clássico da Onça (filé ao poivre)",
+    "Caipirinha Onça Pintada"
+   ],
+   "fila": "Aceita reserva pelo site.",
+   "ambiente": "Reduto boêmio no térreo do Edifício Copan."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Formosa Hi-Fi": {
+  "musica": "Discos de vinil com curadoria",
+  "instagram": "formosahifi",
+  "ficha": {
+   "fila": "Sócios do clube de membros entram sem fila.",
+   "ambiente": "Bar de audição na Galeria Formosa, restaurada, com acústica projetada para ouvir discos."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Drosophyla": {
+  "instagram": "drosophylabar",
+  "ficha": {
+   "desde": "1986, em Belo Horizonte"
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Al Janiah": {
+  "ficha": {
+   "fila": "Aceita reserva.",
+   "ambiente": "Espaço cultural e político árabe no centro, com mesas ao ar livre, bom para grupos."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "Bar do Cofre": {
+  "instagram": "subastor",
+  "ficha": {
+   "fila": "Reserva pelo site do SubAstor."
+  },
+  "fonte": "site oficial, 23/12/2026"
+ },
+ "TAN TAN": {
+  "ficha": {
+   "pedir": [
+    "Vinagrete de polvo com mitsuba",
+    "Bolinho de carne de porco",
+    "Cogumelos na chapa"
+   ],
+   "ambiente": "Todo preto e de luz baixa, com dois balcões: um de comida e um de bar."
+  },
+  "fonte": "Forbes Brasil e Folha de Pernambuco, 23/12/2026"
+ }
+}
