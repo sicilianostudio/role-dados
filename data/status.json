@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-23T20:57:45.531905+00:00",
-  "osm": 4833,
-  "osm_v2": 4833,
+  "started": "2026-12-23T21:09:56.738097+00:00",
+  "osm": 4835,
+  "osm_v2": 4835,
   "overture_release": "2026-12-16.0",
   "overture_candidates": 205039,
   "overture_kept": 56431,
@@ -195,13 +195,13 @@
     "restaurante:armenian_restaurant": 15,
     "restaurante:fish_and_chips_restaurant": 14
   },
-  "merged_osm_overture": 3293,
+  "merged_osm_overture": 3294,
   "overture_internal_duplicates": 1370,
   "v2": {
-    "count": 56601,
+    "count": 56602,
     "byKind": {
       "bar": 8863,
-      "restaurante": 29363,
+      "restaurante": 29364,
       "cafe": 3323,
       "balada": 511,
       "teatro_cinema": 550,
@@ -216,9 +216,9 @@
       "show": 1281
     },
     "bySource": {
-      "o": 1875,
-      "ov": 2958,
-      "v": 51768
+      "o": 1876,
+      "ov": 2959,
+      "v": 51767
     },
     "chains": 6513,
     "chainsByKind": {
@@ -267,6 +267,7 @@
     "Teatro Studio Heleny Guariba",
     "Quinta do Marquês Alphaville / Conde"
   ],
+  "cur_fichas": 15,
   "cur_old_picks_kept": [
     "Bar Charles Edward",
     "Bar do Juarez",
@@ -342,7 +343,7 @@
     "phone": 44619,
     "website": 20398,
     "brand": 5515,
-    "amenity": 3756,
+    "amenity": 3758,
     "addr:street": 3296,
     "addr:housenumber": 3077,
     "contact:instagram": 1561,
@@ -350,7 +351,7 @@
     "addr:suburb": 1090,
     "shop": 1010,
     "opening_hours": 830,
-    "check_date": 325,
+    "check_date": 327,
     "outdoor_seating": 316,
     "brand:wikidata": 302,
     "wheelchair": 295,
@@ -399,20 +400,20 @@
   },
   "v2_size_mb": 20.59,
   "version": 1,
-  "updated": "2026-12-23T20:58:12+00:00",
+  "updated": "2026-12-23T21:10:33+00:00",
   "license": "© colaboradores do OpenStreetMap (ODbL); CNPJ: Receita Federal; endereços: IBGE CNEFE 2022",
-  "count": 2953,
+  "count": 2955,
   "withHours": 489,
   "withGoogleID": 0,
   "byAmenity": {
-    "restaurant": 2196,
+    "restaurant": 2198,
     "nightclub": 66,
     "bar": 389,
     "pub": 300,
     "biergarten": 2
   },
   "bySource": {
-    "osm": 2953
+    "osm": 2955
   },
-  "finished": "2026-12-23T20:58:12.770635+00:00"
+  "finished": "2026-12-23T21:10:33.113756+00:00"
 }
