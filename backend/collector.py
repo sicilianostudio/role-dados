@@ -33,6 +33,7 @@ import cnpj_source
 import overture_source
 import places_v2
 import app_export
+import curadoria_sp
 
 OVERPASS = [
     "https://overpass-api.de/api/interpreter",
@@ -290,6 +291,9 @@ def write_v2(osm_compact, args, status):
 
 def write_app(allp, updated, license_text, status):
     recs = [app_export.record(p) for p in allp]
+    # Curadoria feita à mão (planilha): vira a seleção principal e entra na frente da base.
+    recs, cur_info = curadoria_sp.merge(recs)
+    status.update(cur_info)
     vibes = {}
     for r in recs:
         for v in r.get("x", []):
