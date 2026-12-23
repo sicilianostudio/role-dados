@@ -41,7 +41,9 @@
   "musica": "Pop e indie",
   "dica": "Vá em dia de semana para conseguir lugar no balcão.",
   "instagram": "https://www.instagram.com/guilhotinabar/",
-  "emoji": "🔪"
+  "emoji": "🔪",
+  "horario": "Tu-Fr 18:00-01:00; Sa 17:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 27/12/2024)"
  },
  {
   "id": "n6481658285",
@@ -83,7 +85,9 @@
   ],
   "musica": "Hip hop e soul",
   "dica": "Peça os drinks da casa e algo para beliscar no balcão.",
-  "emoji": "🍜"
+  "emoji": "🍜",
+  "horario": "Tu-Th,Su 18:00-23:30; Fr,Sa 18:00-00:30",
+  "horario_fonte": "Guia da Semana"
  },
  {
   "id": "v98e95885-0666-49a6-b56e-ec4640ed9bbc",
@@ -103,7 +107,9 @@
   ],
   "musica": "Rock clássico baixo",
   "dica": "Peça uma degustação guiada se quiser conhecer estilos diferentes.",
-  "emoji": "🥃"
+  "emoji": "🥃",
+  "horario": "Tu-Sa 18:00-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 27/11/2025)"
  },
  {
   "id": "vfc133b2b-20db-4d98-b170-71cd470ebab7",
@@ -124,7 +130,9 @@
   "musica": "Rock e indie",
   "dica": "A calçada vira extensão do bar nas noites cheias.",
   "instagram": "https://www.instagram.com/guaritabar/",
-  "emoji": "💂"
+  "emoji": "💂",
+  "horario": "Tu-Th 18:00-23:00; Fr,Sa 18:00-01:30; Su 17:00-23:30",
+  "horario_fonte": "guia QuintoAndar"
  },
  {
   "id": "n13450313101",
@@ -146,7 +154,9 @@
   "musica": "Jazz",
   "dica": "São poucos bancos: vá cedo e sem grupo grande.",
   "instagram": "https://www.instagram.com/fel.sp/",
-  "emoji": "🍸"
+  "emoji": "🍸",
+  "horario": "Mo-Th 17:00-24:00; Fr 17:00-01:00; Sa 12:00-01:00; Su 14:00-22:00",
+  "horario_fonte": "Gazeta de S.Paulo"
  },
  {
   "id": "v03b973bf-481c-4e79-9f64-3f4445607048",
@@ -166,7 +176,9 @@
   "musica": "Variado",
   "dica": "Bom para esticar depois de um jantar no Centro.",
   "instagram": "https://www.instagram.com/infini.bar/",
-  "emoji": "♾️"
+  "emoji": "♾️",
+  "horario": "We 19:00-24:00; Th 19:00-01:00; Fr,Sa 19:00-02:00",
+  "horario_fonte": "guia BaresSP"
  },
  {
   "id": "n11403815602",
@@ -185,7 +197,9 @@
   ],
   "musica": "Variado",
   "dica": "Bom para começar a noite antes de seguir por Pinheiros.",
-  "emoji": "🐱"
+  "emoji": "🐱",
+  "horario": "Mo-We 17:00-24:00; Th-Sa 12:00-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 22/11/2018)"
  },
  {
   "id": "v4785338c-afee-423a-a4e4-446c27891b83",
@@ -252,7 +266,9 @@
   "musica": "Sem música alta",
   "dica": "Chope e bolinho de bacalhau no fim de tarde.",
   "instagram": "https://www.instagram.com/baroriginal/",
-  "emoji": "🍺"
+  "emoji": "🍺",
+  "horario": "Mo-We 17:00-01:00; Th,Fr 17:00-02:00; Sa 12:00-02:00; Su 12:00-19:00",
+  "horario_fonte": "guia BaresSP (atualizado em 27/12/2024)"
  },
  {
   "id": "w1180734344",
@@ -294,7 +310,9 @@
   ],
   "musica": "Samba e MPB ao vivo",
   "dica": "Confira a programação: os shows costumam ter couvert.",
-  "emoji": "🪘"
+  "emoji": "🪘",
+  "horario": "Mo-We 11:00-01:00; Th-Sa 11:00-02:00; Su 11:00-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 15/02/2024)"
  },
  {
   "id": "n13854678393",
@@ -374,7 +392,9 @@
   ],
   "musica": "Sem música",
   "dica": "Um dos poucos lugares bons para comer de madrugada na Vila.",
-  "emoji": "🍻"
+  "emoji": "🍻",
+  "horario": "Mo-Th 16:30-03:30; Fr 16:30-04:30; Sa 12:00-04:30; Su 12:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 20/12/2023)"
  },
  {
   "id": "n13062344208",
@@ -395,7 +415,9 @@
   ],
   "musica": "Sem música",
   "dica": "Peça empanada de carne e cerveja de garrafa.",
-  "emoji": "🥟"
+  "emoji": "🥟",
+  "horario": "Mo-Su 12:30-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 19/12/2023)"
  },
  {
   "id": "va1e77a6c-950a-47b8-947a-06dc1de9ba5e",
@@ -416,7 +438,9 @@
   ],
   "musica": "Sem música",
   "dica": "Tem prato feito bom e barato no almoço.",
-  "emoji": "🛒"
+  "emoji": "🛒",
+  "horario": "Mo-Sa 11:00-24:00; Su 11:00-18:00",
+  "horario_fonte": "guia BaresSP (atualizado em 20/12/2023)"
  },
  {
   "id": "v635e13b2-a53f-4d8f-a431-fb80fa77c90f",
@@ -437,7 +461,9 @@
   ],
   "musica": "Sem música",
   "dica": "O bolinho de carne é obrigatório.",
-  "emoji": "🥘"
+  "emoji": "🥘",
+  "horario": "Tu-Fr 16:00-24:00; Sa 11:00-21:00; Su 11:00-18:00",
+  "horario_fonte": "guia BaresSP (atualizado em 04/01/2022)"
  },
  {
   "id": "v03e99340-823c-41f9-8d98-7d5e35df1a64",
@@ -457,7 +483,9 @@
   ],
   "musica": "Soul e brasilidades",
   "dica": "Sente no balcão e peça o bolovo.",
-  "emoji": "👄"
+  "emoji": "👄",
+  "horario": "Mo-We 18:00-24:00; Th-Sa 18:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 19/05/2021)"
  },
  {
   "id": "v2de88ac1-be55-4f5c-a6df-1770932d8680",
@@ -478,7 +506,9 @@
   ],
   "musica": "DJ, pop e brasilidades",
   "dica": "Enche tarde: o auge é depois da meia-noite.",
-  "emoji": "🐈"
+  "emoji": "🐈",
+  "horario": "Mo-We 18:00-01:00; Th-Sa 19:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 08/11/2019)"
  },
  {
   "id": "n4528920989",
@@ -520,7 +550,9 @@
   ],
   "musica": "Jazz e DJ",
   "dica": "Peça um lugar no mezanino, de frente para o janelão.",
-  "emoji": "🌊"
+  "emoji": "🌊",
+  "horario": "24/7",
+  "horario_fonte": "guia BaresSP (atualizado em 29/01/2026)"
  },
  {
   "id": "v88cc9e13-dd85-4dde-bb8b-7d4e58e8d963",
@@ -540,7 +572,9 @@
   ],
   "musica": "Jazz baixo",
   "dica": "Perfeito para ir a dois e conversar.",
-  "emoji": "🪑"
+  "emoji": "🪑",
+  "horario": "Mo-Su 17:30-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 16/03/2026)"
  },
  {
   "id": "v4769e80c-76cc-45e9-abe5-cfb60fcdb20d",
@@ -561,7 +595,9 @@
   ],
   "musica": "Samba e choro ao vivo",
   "dica": "Chegue antes do show começar: depois, só em pé e apertado.",
-  "emoji": "🪘"
+  "emoji": "🪘",
+  "horario": "Tu,We 20:00-01:00; Th-Sa 22:00-03:00; Su 20:00-00:30",
+  "horario_fonte": "guia BaresSP (atualizado em 17/01/2022)"
  },
  {
   "id": "v03a45572-e075-4fe0-aa5c-e07d52ba0f1b",
@@ -581,7 +617,9 @@
   ],
   "musica": "Pop e sertanejo",
   "dica": "Fica cheio de quinta a sábado.",
-  "emoji": "🐄"
+  "emoji": "🐄",
+  "horario": "Mo-Fr 12:00-01:00; Sa,Su 11:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 30/03/2021)"
  },
  {
   "id": "v6ad317d7-c2a1-449f-907d-b67eb8424a5a",
@@ -603,7 +641,9 @@
   "musica": "Jazz",
   "dica": "Reserve com antecedência.",
   "instagram": "https://www.instagram.com/subastor/",
-  "emoji": "🔐"
+  "emoji": "🔐",
+  "horario": "Tu 16:00-23:00; We,Th 12:00-24:00; Fr,Sa 12:00-01:00; Su 12:00-20:00",
+  "horario_fonte": "site do Farol Santander, 23/12/2026"
  },
  {
   "id": "n4918369714",
@@ -717,7 +757,9 @@
   "musica": "Pop, funk e eletrônico",
   "dica": "Lota no fim de tarde de sábado.",
   "instagram": "https://www.instagram.com/highlinebar/",
-  "emoji": "🏙️"
+  "emoji": "🏙️",
+  "horario": "Th 18:00-03:00; Fr 18:00-05:00; Sa 14:00-04:00",
+  "horario_fonte": "guia BaresSP (atualizado em 15/03/2022)"
  },
  {
   "id": "v940cef77-33b7-4bcd-a6d8-624bcc9a6ad5",
@@ -825,7 +867,9 @@
   ],
   "musica": "Jazz ao vivo",
   "dica": "Peça mesa no salão do palco.",
-  "emoji": "🎻"
+  "emoji": "🎻",
+  "horario": "Tu 19:00-24:00; We 19:00-02:00; Th 19:00-01:00; Fr 19:00-02:30; Sa 19:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 11/01/2022)"
  },
  {
   "id": "vb68246a3-4636-49bd-9d84-2dba2f923315",
@@ -846,7 +890,9 @@
   ],
   "musica": "Jazz e bossa ao vivo",
   "dica": "O traje é mais arrumado: vá bem vestido.",
-  "emoji": "🎙️"
+  "emoji": "🎙️",
+  "horario": "Mo-Sa 19:00-03:00",
+  "horario_fonte": "guia BaresSP (atualizado em 22/03/2021)"
  },
  {
   "id": "v20865ec6-358c-4a31-8a8a-b9420e36730a",
@@ -892,7 +938,9 @@
   "musica": "Techno e house",
   "dica": "Compre ingresso antecipado e chegue depois da 1h.",
   "instagram": "https://www.instagram.com/dedgesp/",
-  "emoji": "🪩"
+  "emoji": "🪩",
+  "horario": "Th-Sa 23:00-07:00; Su 09:00-17:00",
+  "horario_fonte": "guia BaresSP (atualizado em 02/12/2021)"
  },
  {
   "id": "w424630894",
@@ -976,7 +1024,9 @@
   "musica": "Pop, indie e rock",
   "dica": "Boa para aniversário em grupo.",
   "instagram": "https://www.instagram.com/blitzhaus/",
-  "emoji": "⚡"
+  "emoji": "⚡",
+  "horario": "Th 19:00-02:00; Fr 22:00-06:00; Sa 20:00-06:00",
+  "horario_fonte": "guia BaresSP (atualizado em 26/11/2021)"
  },
  {
   "id": "v4dada995-6546-4d17-9b27-10ad6fa85789",
@@ -997,7 +1047,9 @@
   ],
   "musica": "House, pop e disco",
   "dica": "O terraço é o melhor lugar para respirar entre uma pista e outra.",
-  "emoji": "🦁"
+  "emoji": "🦁",
+  "horario": "Th-Sa 23:45-06:00",
+  "horario_fonte": "guia BaresSP (atualizado em 15/03/2022)"
  },
  {
   "id": "vada5abb0-d149-4eaa-8361-86fdef24bc29",
@@ -1018,7 +1070,9 @@
   "musica": "Disco, house e brasilidades",
   "dica": "Chega a lotar: vá cedo para garantir entrada.",
   "tipo": "balada",
-  "emoji": "🕺"
+  "emoji": "🕺",
+  "horario": "Mo 23:30-06:00; We 23:00-05:00; Th-Sa 23:30-06:00; Su 20:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 02/12/2021)"
  },
  {
   "id": "v52424b88-cc8b-4bbd-a880-7668dd5433c4",
@@ -1440,7 +1494,9 @@
   ],
   "musica": "Rock e pop ao vivo",
   "dica": "Confira a programação da semana.",
-  "emoji": "🙏"
+  "emoji": "🙏",
+  "horario": "Mo,Tu,Th 19:00-01:00; Fr 20:00-03:00; Sa 14:00-20:00,22:00-03:00; Su 17:00-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 18/01/2022)"
  },
  {
   "id": "w423736188",
@@ -1460,7 +1516,9 @@
   ],
   "musica": "Rock ao vivo",
   "dica": "Boa opção para depois do trabalho.",
-  "emoji": "🎸"
+  "emoji": "🎸",
+  "horario": "Tu 17:00-24:00; We-Sa 17:00-01:30; Su 15:30-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 02/03/2026)"
  },
  {
   "id": "n5266750521",
@@ -1482,7 +1540,9 @@
   "musica": "Rock ao vivo",
   "dica": "Tem banda quase toda noite.",
   "instagram": "https://www.instagram.com/omalleysbar/",
-  "emoji": "☘️"
+  "emoji": "☘️",
+  "horario": "Mo-Th 18:00-02:30; Fr 18:00-04:00; Sa 14:00-04:00; Su 14:00-02:30",
+  "horario_fonte": "guia BaresSP (atualizado em 27/02/2026)"
  },
  {
   "id": "v62e2739a-1133-4c83-8c44-f86add3e092a",
@@ -1652,7 +1712,9 @@
   "musica": "MPB e pop",
   "dica": "Vá de dia para aproveitar o jardim.",
   "tipo": "bar",
-  "emoji": "🥭"
+  "emoji": "🥭",
+  "horario": "Mo-Sa 12:00-01:00; Su 12:00-22:00",
+  "horario_fonte": "guia BaresSP (atualizado em 21/01/2022)"
  },
  {
   "id": "v1737577b-5cc9-4f3f-a484-69a36497e109",
@@ -1673,7 +1735,9 @@
   ],
   "musica": "Samba e pop",
   "dica": "Bom para ver o movimento da Vila.",
-  "emoji": "🏖️"
+  "emoji": "🏖️",
+  "horario": "Tu-Fr 16:00-02:00; Sa 12:00-02:00; Su 12:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 25/03/2024)"
  },
  {
   "id": "n6681941782",
@@ -2029,7 +2093,9 @@
   ],
   "musica": "Piano e jazz",
   "dica": "Bom para um drink antes de subir ao Seen.",
-  "emoji": "🥂"
+  "emoji": "🥂",
+  "horario": "Mo-Su 08:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 04/04/2024)"
  },
  {
   "id": "vc0731226-7dc0-4399-806d-d4877d6f5b21",
