@@ -1157,7 +1157,9 @@
   "musica": "DJs e vinil",
   "dica": "Boa pedida para quem quer ouvir som bom sem ir à balada.",
   "instagram": "https://www.instagram.com/caracolbar/",
-  "emoji": "🐌"
+  "emoji": "🐌",
+  "horario": "Tu,We 19:00-01:00; Th-Sa 19:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 04/04/2026)"
  },
  {
   "id": "v6febf00a-6b14-47f7-93ff-3e83b6860827",
@@ -1178,7 +1180,9 @@
   "musica": "Vinil: jazz, soul e city pop",
   "dica": "Vá cedo para sentar perto do som.",
   "instagram": "https://www.instagram.com/domobarsp/",
-  "emoji": "🎧"
+  "emoji": "🎧",
+  "horario": "Tu-Sa 19:00-24:00",
+  "horario_fonte": "guia BaresSP (atualizado em 22/08/2025)"
  },
  {
   "id": "v7f1fe53e-e4fe-41c4-beec-bc41cd5ff84e",
@@ -1199,7 +1203,9 @@
   "musica": "DJs variados",
   "dica": "Bom para emendar depois de um jantar no Centro.",
   "instagram": "https://www.instagram.com/matizbarsp/",
-  "emoji": "🎨"
+  "emoji": "🎨",
+  "horario": "Tu,We 19:00-24:00; Th 19:00-02:00; Fr,Sa 19:00-03:00; Su 16:00-22:00",
+  "horario_fonte": "guia BaresSP (atualizado em 10/09/2025)"
  },
  {
   "id": "v2ac84472-5b9b-4e88-9960-37cf95f4909b",
@@ -1219,7 +1225,9 @@
   ],
   "musica": "Vinil",
   "dica": "Sente perto do balcão para acompanhar a seleção.",
-  "emoji": "📻"
+  "emoji": "📻",
+  "horario": "Tu-Th 19:00-24:00; Fr 19:00-01:00; Sa 14:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 23/12/2025)"
  },
  {
   "id": "n4985185141",
@@ -1240,7 +1248,9 @@
   "musica": "Vinil e hi-fi",
   "dica": "É pequeno: vale reservar.",
   "instagram": "https://www.instagram.com/formosahifi/",
-  "emoji": "🎚️"
+  "emoji": "🎚️",
+  "horario": "Tu-Th,Su 19:00-24:00; Fr,Sa 19:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 16/03/2026)"
  },
  {
   "id": "n1973286167",
@@ -1345,7 +1355,9 @@
   ],
   "musica": "Rock",
   "dica": "Bom para um chope depois do trabalho.",
-  "emoji": "🍯"
+  "emoji": "🍯",
+  "horario": "Mo 12:00-15:00; Tu-Sa 12:00-22:00; Su 12:00-19:00",
+  "horario_fonte": "guia BaresSP (atualizado em 27/12/2024)"
  },
  {
   "id": "v7fe8477f-aaaa-496d-bafc-e063ca3fca8b",
@@ -1669,7 +1681,9 @@
   "dica": "Explore os ambientes antes de escolher onde sentar.",
   "instagram": "https://www.instagram.com/drosophylabar/",
   "tipo": "bar",
-  "emoji": "🪰"
+  "emoji": "🪰",
+  "horario": "Tu,We 18:00-24:00; Th-Sa 18:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 21/09/2023)"
  },
  {
   "id": "n4305213694",
@@ -1818,7 +1832,9 @@
   "musica": "Jazz",
   "dica": "Peça um drink fora da carta ao bartender.",
   "sem_site": true,
-  "emoji": "⚗️"
+  "emoji": "⚗️",
+  "horario": "Mo,Th,Fr 19:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 24/06/2021)"
  },
  {
   "id": "v6d72d6dd-339d-42fa-b9f7-c04615ddd59d",
@@ -1839,7 +1855,9 @@
   "musica": "Brasilidades",
   "dica": "Comece pelo vermute da casa com tônica.",
   "instagram": "https://www.instagram.com/trincabar/",
-  "emoji": "🫒"
+  "emoji": "🫒",
+  "horario": "Tu-Sa 18:00-01:00",
+  "horario_fonte": "guia BaresSP (atualizado em 03/12/2025)"
  },
  {
   "id": "v9e9512b8-e585-4a01-8dfe-63e7c1fb9347",
@@ -2008,7 +2026,9 @@
   ],
   "musica": "Brasilidades",
   "dica": "Bom ponto de partida para a noite no Centro.",
-  "emoji": "🍹"
+  "emoji": "🍹",
+  "horario": "Tu-Th 19:00-01:00; Fr 19:00-02:00; Sa 18:00-02:00",
+  "horario_fonte": "guia BaresSP (atualizado em 12/12/2025)"
  },
  {
   "id": "n6620934167",
@@ -2116,7 +2136,9 @@
   ],
   "musica": "DJ",
   "dica": "Prove uma variação da casa antes do clássico.",
-  "emoji": "🍊"
+  "emoji": "🍊",
+  "horario": "Mo-We 18:00-24:00; Th-Sa 18:00-01:00; Su 18:00-23:00",
+  "horario_fonte": "guia BaresSP (atualizado em 13/05/2021)"
  },
  {
   "id": "n6736650585",
