@@ -1,7 +1,5 @@
 {
-  "started": "2026-12-22T03:40:46.949265+00:00",
-  "osm_error": "Não deu para baixar do Overpass: Expecting value: line 1 column 1 (char 0)",
-  "osm_kept_from_previous": 4829,
+  "started": "2026-12-22T04:04:59.114053+00:00",
   "osm": 4829,
   "osm_v2": 4829,
   "overture_release": "2026-12-16.0",
@@ -336,7 +334,7 @@
   },
   "v2_size_mb": 20.59,
   "version": 1,
-  "updated": "2026-12-22T03:44:36+00:00",
+  "updated": "2026-12-22T04:06:43+00:00",
   "license": "© colaboradores do OpenStreetMap (ODbL); CNPJ: Receita Federal; endereços: IBGE CNEFE 2022",
   "count": 2953,
   "withHours": 489,
@@ -351,5 +349,5 @@
   "bySource": {
     "osm": 2953
   },
-  "finished": "2026-12-22T03:44:36.925061+00:00"
+  "finished": "2026-12-22T04:06:43.465814+00:00"
 }
