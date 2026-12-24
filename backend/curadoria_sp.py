@@ -458,9 +458,8 @@ def merge(recs):
             if not recs[found[0][3]].get("pk"):
                 base.pop("pk", None)
 
-        addr = re.sub(r",?\s*(São Paulo|Sao Paulo)\s*-\s*SP.*$", "", row.get("Endereço (Google)") or "").strip(" ,-")
-        if row.get("Cidade") and row["Cidade"] != "São Paulo":
-            addr = re.sub(r"\s*-\s*SP.*$", "", addr)
+        # endereço sem o final "Cidade - UF, CEP, Brasil" (a cidade vai em "cy" quando não é São Paulo)
+        addr = re.sub(r",?\s*[^,\-]+\s*-\s*[A-Z]{2}(,.*)?$", "", row.get("Endereço (Google)") or "").strip(" ,-")
         r = {"i": base.get("i") or f"gp-{pid}", "n": row["Nome"], "k": kind, "la": round(la, 6), "lo": round(lo, 6),
              "a": addr, "g": pid, "pk": 1, "lv": row.get("Nível") or "D", "ct": row["Categoria"],
              "d": row.get("Por que é único") or ""}
