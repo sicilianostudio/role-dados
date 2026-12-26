@@ -37,6 +37,7 @@ def strip(s):
 # ---------------------------------------------------------------- horário (português -> formato do OSM)
 
 DAYS = {"seg": "Mo", "ter": "Tu", "qua": "We", "qui": "Th", "sex": "Fr", "sab": "Sa", "dom": "Su"}
+ORDER = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 RANGE = re.compile(r"(\d{1,2})h(\d{2})?\s*(?:-|–|as|a)\s*(\d{1,2})h(\d{2})?")
 
 
@@ -52,6 +53,9 @@ def _days(text):
         ends = [DAYS.get(x.strip()[:3]) for x in re.split(r"\s*(?:-|–| a )\s*", part)]
         if not ends or any(e is None for e in ends) or len(ends) > 2:
             return None
+        if len(ends) == 2 and ORDER.index(ends[0]) > ORDER.index(ends[1]):     # "Qui-Ter" dá a volta na semana
+            out += [f"{ends[0]}-Su" if ends[0] != "Su" else "Su", f"Mo-{ends[1]}" if ends[1] != "Mo" else "Mo"]
+            continue
         out.append("-".join(ends))
     return ",".join(out) or None
 
@@ -82,7 +86,7 @@ def _clean(text):
 def hours_to_osm(text):
     """'Ter-Qui, Dom 18h-2h; Sex-Sáb 18h-4h' -> 'Tu-Th,Su 18:00-02:00; Fr,Sa... ' (None se não entender)."""
     rules = []
-    text = _clean(text)
+    text = re.sub(r"\s*\([^)]*\)", "", _clean(text))       # "(fecha quarta; agendamento prévio)" vai fora
     for rule in re.split(r"\s*[;|]\s*", text):
         if not rule:
             continue
@@ -114,6 +118,25 @@ def hours_to_osm(text):
         days, times = rule.split(" ", 1)
         merged[days] = merged[days] + "," + times if days in merged else times
     return "; ".join(f"{d} {t}" for d, t in merged.items()) or None
+
+
+def season_note(row):
+    """Aviso de temporada e datas especiais (só algumas abas da planilha têm essas colunas)."""
+    parts = []
+    changes = row.get("Muda na temporada?")
+    high, low = row.get("Horário na alta temporada") or "", row.get("Horário na baixa temporada") or ""
+    known = [t for t in (high, low) if t and "confirmar" not in strip(t)]
+    if changes in ("Sim", "Provável"):
+        if known and high != low:
+            if high in known:
+                parts.append(f"Alta temporada: {high}.")
+            if low in known:
+                parts.append(f"Baixa temporada: {low}.")
+        else:
+            parts.append("O horário pode mudar na temporada; confirme com o lugar.")
+    if row.get("Datas especiais"):
+        parts.append(f"Datas especiais: {row['Datas especiais']}.")
+    return " ".join(parts)
 
 
 def _closing_opening(osm):
@@ -252,7 +275,7 @@ EMOJI_RULES = [
     (r"futebol|estadio|pacaembu|allianz|neo quimica", "⚽"), (r"tenis\b|beach tennis|padel", "🎾"), (r"golfe?\b", "⛳"),
     (r"dardo|axe", "🎯"), (r"poker|baralho|carteado", "🃏"), (r"xadrez", "♟️"),
     (r"trem\b|ferrovi|maria-fumaca|locomotiva|vagao", "🚂"), (r"zoo|safari", "🦁"), (r"aquario", "🐠"), (r"borboleta", "🦋"),
-    (r"planetario|observatorio|astronom", "🔭"), (r"mirante|skyline|vista 360", "🌆", "L"), (r"cachoeira", "💦"),
+    (r"planetario|observatorio|astronom", "🔭"), (r"mirante|skyline|vista 360", "🌆", "L"), (r"praia", "🏖️", "P"), (r"forte\b|fortaleza d", "🏰", "P"), (r"ruinas?\b", "🏚️", "P"), (r"farol", "🗼", "P"), (r"quilombo", "🛖", "P"), (r"cachoeira", "💦"),
     (r"trilha|pico d|serra\b|mata atlantica", "🥾", "L"), (r"jardim botanico|orquid|flores\b", "🌺"), (r"jardim oriental|jardim japones", "⛩️"),
     (r"represa|lago\b|pedalinho", "🛶", "L"), (r"cemiterio", "🪦"), (r"igreja|catedral|mosteiro|capela|basilica", "⛪", "L"),
     (r"templo|budis|zen\b", "☸️"), (r"castelo|palacio|solar\b", "🏰"), (r"grafite|street art|beco do batman|mural", "🎨"),
@@ -468,6 +491,9 @@ def merge(recs):
         if osm_hours:
             r["h"] = osm_hours
             r["hs"] = HOURS_SOURCE
+        note = season_note(row)
+        if note:
+            r["hn"] = note
         for k in BASE_KEYS:
             if base.get(k):
                 r[k] = base[k]
